@@ -31,6 +31,8 @@ lesson_2/
 ├── init/
 │   └── init.sql                # схема и таблица заказов
 ├── dags/
+│   ├── demo_linear.py          # простой линейный граф
+│   ├── demo_parallel.py        # независимые ветки и объединение
 │   ├── order_data.py           # воспроизводимый CSV и валидация
 │   └── orders_etl.py           # готовый DAG со всей логикой задач
 ├── exercises/
@@ -218,6 +220,13 @@ docker compose exec airflow-scheduler airflow dags list
 ---
 
 ## Шаг 7. Прочитать готовый DAG
+
+Перед разбором ETL можно открыть в UI два демонстрационных DAG с тегом `demo`:
+
+- `demo_linear`: `start → process → finish`;
+- `demo_parallel`: после `start` обе ветки `branch_a` и `branch_b` готовы независимо, а `finish` ждёт успеха обеих.
+
+Снимите DAG с паузы, выполните Trigger и откройте Graph. В примерах используется `PythonOperator`: задачи печатают значения в лог и возвращают их через XCom с ключом `return_value`. Следующие задачи читают результаты через `ti.xcom_pull()`. В `demo_linear` значения идут по цепочке `10 → 15 → 15`; в `demo_parallel` ветки получают `10`, возвращают `20` и `110`, а `finish` возвращает сумму `130`. Откройте Logs и XCom каждого Task Instance и сопоставьте значения с Graph. Возможность параллельного исполнения зависит от свободных ресурсов Airflow.
 
 Откройте `dags/orders_etl.py`. Найдите:
 
