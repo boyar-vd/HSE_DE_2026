@@ -1,0 +1,7206 @@
+{
+  "snapshot_id": "calendar_003",
+  "as_of": "2026-11-25T06:00:00Z",
+  "records": [
+    {
+      "product_id": "SKU0001",
+      "name": "Продукт 1",
+      "category": "Здоровое питание",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0002",
+      "name": "Продукт 2",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0003",
+      "name": "Продукт 3",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0004",
+      "name": "Продукт 4",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0005",
+      "name": "Продукт 5",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0006",
+      "name": "Продукт 6",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0007",
+      "name": "Продукт 7",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0008",
+      "name": "Продукт 8",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0009",
+      "name": "Продукт 9",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0010",
+      "name": "Продукт 10",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0011",
+      "name": "Продукт 11",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0012",
+      "name": "Продукт 12",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0013",
+      "name": "Продукт 13",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0014",
+      "name": "Продукт 14",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0015",
+      "name": "Продукт 15",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0016",
+      "name": "Продукт 16",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0017",
+      "name": "Продукт 17",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0018",
+      "name": "Продукт 18",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0019",
+      "name": "Продукт 19",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0020",
+      "name": "Продукт 20",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0021",
+      "name": "Продукт 21",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0022",
+      "name": "Продукт 22",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0023",
+      "name": "Продукт 23",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0024",
+      "name": "Продукт 24",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0025",
+      "name": "Продукт 25",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0026",
+      "name": "Продукт 26",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0027",
+      "name": "Продукт 27",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0028",
+      "name": "Продукт 28",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0029",
+      "name": "Продукт 29",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0030",
+      "name": "Продукт 30",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0031",
+      "name": "Продукт 31",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0032",
+      "name": "Продукт 32",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0033",
+      "name": "Продукт 33",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0034",
+      "name": "Продукт 34",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0035",
+      "name": "Продукт 35",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0036",
+      "name": "Продукт 36",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0037",
+      "name": "Продукт 37",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0038",
+      "name": "Продукт 38",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0039",
+      "name": "Продукт 39",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0040",
+      "name": "Продукт 40",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0041",
+      "name": "Продукт 41",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0042",
+      "name": "Продукт 42",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0043",
+      "name": "Продукт 43",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0044",
+      "name": "Продукт 44",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0045",
+      "name": "Продукт 45",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0046",
+      "name": "Продукт 46",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0047",
+      "name": "Продукт 47",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0048",
+      "name": "Продукт 48",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0049",
+      "name": "Продукт 49",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0050",
+      "name": "Продукт 50",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0051",
+      "name": "Продукт 51",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0052",
+      "name": "Продукт 52",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0053",
+      "name": "Продукт 53",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0054",
+      "name": "Продукт 54",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0055",
+      "name": "Продукт 55",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0056",
+      "name": "Продукт 56",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0057",
+      "name": "Продукт 57",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0058",
+      "name": "Продукт 58",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0059",
+      "name": "Продукт 59",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0060",
+      "name": "Продукт 60",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0061",
+      "name": "Продукт 61",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0062",
+      "name": "Продукт 62",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0063",
+      "name": "Продукт 63",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0064",
+      "name": "Продукт 64",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0065",
+      "name": "Продукт 65",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0066",
+      "name": "Продукт 66",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0067",
+      "name": "Продукт 67",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0068",
+      "name": "Продукт 68",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0069",
+      "name": "Продукт 69",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0070",
+      "name": "Продукт 70",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0071",
+      "name": "Продукт 71",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0072",
+      "name": "Продукт 72",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0073",
+      "name": "Продукт 73",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0074",
+      "name": "Продукт 74",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0075",
+      "name": "Продукт 75",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0076",
+      "name": "Продукт 76",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0077",
+      "name": "Продукт 77",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0078",
+      "name": "Продукт 78",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0079",
+      "name": "Продукт 79",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0080",
+      "name": "Продукт 80",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0081",
+      "name": "Продукт 81",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0082",
+      "name": "Продукт 82",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0083",
+      "name": "Продукт 83",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0084",
+      "name": "Продукт 84",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0085",
+      "name": "Продукт 85",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0086",
+      "name": "Продукт 86",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0087",
+      "name": "Продукт 87",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0088",
+      "name": "Продукт 88",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0089",
+      "name": "Продукт 89",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0090",
+      "name": "Продукт 90",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0091",
+      "name": "Продукт 91",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0092",
+      "name": "Продукт 92",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0093",
+      "name": "Продукт 93",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0094",
+      "name": "Продукт 94",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0095",
+      "name": "Продукт 95",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0096",
+      "name": "Продукт 96",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0097",
+      "name": "Продукт 97",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0098",
+      "name": "Продукт 98",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0099",
+      "name": "Продукт 99",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0100",
+      "name": "Продукт 100",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0101",
+      "name": "Продукт 101",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0102",
+      "name": "Продукт 102",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0103",
+      "name": "Продукт 103",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0104",
+      "name": "Продукт 104",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0105",
+      "name": "Продукт 105",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0106",
+      "name": "Продукт 106",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0107",
+      "name": "Продукт 107",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0108",
+      "name": "Продукт 108",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0109",
+      "name": "Продукт 109",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0110",
+      "name": "Продукт 110",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0111",
+      "name": "Продукт 111",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0112",
+      "name": "Продукт 112",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0113",
+      "name": "Продукт 113",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0114",
+      "name": "Продукт 114",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0115",
+      "name": "Продукт 115",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0116",
+      "name": "Продукт 116",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0117",
+      "name": "Продукт 117",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0118",
+      "name": "Продукт 118",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0119",
+      "name": "Продукт 119",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0120",
+      "name": "Продукт 120",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0121",
+      "name": "Продукт 121",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0122",
+      "name": "Продукт 122",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0123",
+      "name": "Продукт 123",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0124",
+      "name": "Продукт 124",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0125",
+      "name": "Продукт 125",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0126",
+      "name": "Продукт 126",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0127",
+      "name": "Продукт 127",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0128",
+      "name": "Продукт 128",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0129",
+      "name": "Продукт 129",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0130",
+      "name": "Продукт 130",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0131",
+      "name": "Продукт 131",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0132",
+      "name": "Продукт 132",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0133",
+      "name": "Продукт 133",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0134",
+      "name": "Продукт 134",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0135",
+      "name": "Продукт 135",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0136",
+      "name": "Продукт 136",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0137",
+      "name": "Продукт 137",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0138",
+      "name": "Продукт 138",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0139",
+      "name": "Продукт 139",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0140",
+      "name": "Продукт 140",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0141",
+      "name": "Продукт 141",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0142",
+      "name": "Продукт 142",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0143",
+      "name": "Продукт 143",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0144",
+      "name": "Продукт 144",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0145",
+      "name": "Продукт 145",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0146",
+      "name": "Продукт 146",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0147",
+      "name": "Продукт 147",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0148",
+      "name": "Продукт 148",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0149",
+      "name": "Продукт 149",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0150",
+      "name": "Продукт 150",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0151",
+      "name": "Продукт 151",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0152",
+      "name": "Продукт 152",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0153",
+      "name": "Продукт 153",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0154",
+      "name": "Продукт 154",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0155",
+      "name": "Продукт 155",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0156",
+      "name": "Продукт 156",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0157",
+      "name": "Продукт 157",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0158",
+      "name": "Продукт 158",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0159",
+      "name": "Продукт 159",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0160",
+      "name": "Продукт 160",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0161",
+      "name": "Продукт 161",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0162",
+      "name": "Продукт 162",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0163",
+      "name": "Продукт 163",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0164",
+      "name": "Продукт 164",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0165",
+      "name": "Продукт 165",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0166",
+      "name": "Продукт 166",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0167",
+      "name": "Продукт 167",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0168",
+      "name": "Продукт 168",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0169",
+      "name": "Продукт 169",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0170",
+      "name": "Продукт 170",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0171",
+      "name": "Продукт 171",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0172",
+      "name": "Продукт 172",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0173",
+      "name": "Продукт 173",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0174",
+      "name": "Продукт 174",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0175",
+      "name": "Продукт 175",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0176",
+      "name": "Продукт 176",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0177",
+      "name": "Продукт 177",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0178",
+      "name": "Продукт 178",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0179",
+      "name": "Продукт 179",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0180",
+      "name": "Продукт 180",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0181",
+      "name": "Продукт 181",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0182",
+      "name": "Продукт 182",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0183",
+      "name": "Продукт 183",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0184",
+      "name": "Продукт 184",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0185",
+      "name": "Продукт 185",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0186",
+      "name": "Продукт 186",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0187",
+      "name": "Продукт 187",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0188",
+      "name": "Продукт 188",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0189",
+      "name": "Продукт 189",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0190",
+      "name": "Продукт 190",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0191",
+      "name": "Продукт 191",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0192",
+      "name": "Продукт 192",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0193",
+      "name": "Продукт 193",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0194",
+      "name": "Продукт 194",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0195",
+      "name": "Продукт 195",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0196",
+      "name": "Продукт 196",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0197",
+      "name": "Продукт 197",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0198",
+      "name": "Продукт 198",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0199",
+      "name": "Продукт 199",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0200",
+      "name": "Продукт 200",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0201",
+      "name": "Продукт 201",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0202",
+      "name": "Продукт 202",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0203",
+      "name": "Продукт 203",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0204",
+      "name": "Продукт 204",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0205",
+      "name": "Продукт 205",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0206",
+      "name": "Продукт 206",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0207",
+      "name": "Продукт 207",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0208",
+      "name": "Продукт 208",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0209",
+      "name": "Продукт 209",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0210",
+      "name": "Продукт 210",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0211",
+      "name": "Продукт 211",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0212",
+      "name": "Продукт 212",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0213",
+      "name": "Продукт 213",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0214",
+      "name": "Продукт 214",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0215",
+      "name": "Продукт 215",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0216",
+      "name": "Продукт 216",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0217",
+      "name": "Продукт 217",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0218",
+      "name": "Продукт 218",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0219",
+      "name": "Продукт 219",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0220",
+      "name": "Продукт 220",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0221",
+      "name": "Продукт 221",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0222",
+      "name": "Продукт 222",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0223",
+      "name": "Продукт 223",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0224",
+      "name": "Продукт 224",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0225",
+      "name": "Продукт 225",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0226",
+      "name": "Продукт 226",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0227",
+      "name": "Продукт 227",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0228",
+      "name": "Продукт 228",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0229",
+      "name": "Продукт 229",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0230",
+      "name": "Продукт 230",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0231",
+      "name": "Продукт 231",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0232",
+      "name": "Продукт 232",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0233",
+      "name": "Продукт 233",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0234",
+      "name": "Продукт 234",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0235",
+      "name": "Продукт 235",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0236",
+      "name": "Продукт 236",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0237",
+      "name": "Продукт 237",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0238",
+      "name": "Продукт 238",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0239",
+      "name": "Продукт 239",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0240",
+      "name": "Продукт 240",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0241",
+      "name": "Продукт 241",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0242",
+      "name": "Продукт 242",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0243",
+      "name": "Продукт 243",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0244",
+      "name": "Продукт 244",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0245",
+      "name": "Продукт 245",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0246",
+      "name": "Продукт 246",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0247",
+      "name": "Продукт 247",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0248",
+      "name": "Продукт 248",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0249",
+      "name": "Продукт 249",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0250",
+      "name": "Продукт 250",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0251",
+      "name": "Продукт 251",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0252",
+      "name": "Продукт 252",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0253",
+      "name": "Продукт 253",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0254",
+      "name": "Продукт 254",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0255",
+      "name": "Продукт 255",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0256",
+      "name": "Продукт 256",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0257",
+      "name": "Продукт 257",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0258",
+      "name": "Продукт 258",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0259",
+      "name": "Продукт 259",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0260",
+      "name": "Продукт 260",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0261",
+      "name": "Продукт 261",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0262",
+      "name": "Продукт 262",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0263",
+      "name": "Продукт 263",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0264",
+      "name": "Продукт 264",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0265",
+      "name": "Продукт 265",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0266",
+      "name": "Продукт 266",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0267",
+      "name": "Продукт 267",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0268",
+      "name": "Продукт 268",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0269",
+      "name": "Продукт 269",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0270",
+      "name": "Продукт 270",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0271",
+      "name": "Продукт 271",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0272",
+      "name": "Продукт 272",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0273",
+      "name": "Продукт 273",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0274",
+      "name": "Продукт 274",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0275",
+      "name": "Продукт 275",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0276",
+      "name": "Продукт 276",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0277",
+      "name": "Продукт 277",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0278",
+      "name": "Продукт 278",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0279",
+      "name": "Продукт 279",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0280",
+      "name": "Продукт 280",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0281",
+      "name": "Продукт 281",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0282",
+      "name": "Продукт 282",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0283",
+      "name": "Продукт 283",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0284",
+      "name": "Продукт 284",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0285",
+      "name": "Продукт 285",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0286",
+      "name": "Продукт 286",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0287",
+      "name": "Продукт 287",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0288",
+      "name": "Продукт 288",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0289",
+      "name": "Продукт 289",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0290",
+      "name": "Продукт 290",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0291",
+      "name": "Продукт 291",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0292",
+      "name": "Продукт 292",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0293",
+      "name": "Продукт 293",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0294",
+      "name": "Продукт 294",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0295",
+      "name": "Продукт 295",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0296",
+      "name": "Продукт 296",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0297",
+      "name": "Продукт 297",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0298",
+      "name": "Продукт 298",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0299",
+      "name": "Продукт 299",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0300",
+      "name": "Продукт 300",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0301",
+      "name": "Продукт 301",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0302",
+      "name": "Продукт 302",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0303",
+      "name": "Продукт 303",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0304",
+      "name": "Продукт 304",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0305",
+      "name": "Продукт 305",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0306",
+      "name": "Продукт 306",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0307",
+      "name": "Продукт 307",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0308",
+      "name": "Продукт 308",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0309",
+      "name": "Продукт 309",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0310",
+      "name": "Продукт 310",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0311",
+      "name": "Продукт 311",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0312",
+      "name": "Продукт 312",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0313",
+      "name": "Продукт 313",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0314",
+      "name": "Продукт 314",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0315",
+      "name": "Продукт 315",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0316",
+      "name": "Продукт 316",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0317",
+      "name": "Продукт 317",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0318",
+      "name": "Продукт 318",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0319",
+      "name": "Продукт 319",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0320",
+      "name": "Продукт 320",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0321",
+      "name": "Продукт 321",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0322",
+      "name": "Продукт 322",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0323",
+      "name": "Продукт 323",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0324",
+      "name": "Продукт 324",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0325",
+      "name": "Продукт 325",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0326",
+      "name": "Продукт 326",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0327",
+      "name": "Продукт 327",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0328",
+      "name": "Продукт 328",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0329",
+      "name": "Продукт 329",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0330",
+      "name": "Продукт 330",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0331",
+      "name": "Продукт 331",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0332",
+      "name": "Продукт 332",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0333",
+      "name": "Продукт 333",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0334",
+      "name": "Продукт 334",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0335",
+      "name": "Продукт 335",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0336",
+      "name": "Продукт 336",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0337",
+      "name": "Продукт 337",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0338",
+      "name": "Продукт 338",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0339",
+      "name": "Продукт 339",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0340",
+      "name": "Продукт 340",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0341",
+      "name": "Продукт 341",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0342",
+      "name": "Продукт 342",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0343",
+      "name": "Продукт 343",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0344",
+      "name": "Продукт 344",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0345",
+      "name": "Продукт 345",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0346",
+      "name": "Продукт 346",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0347",
+      "name": "Продукт 347",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0348",
+      "name": "Продукт 348",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0349",
+      "name": "Продукт 349",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0350",
+      "name": "Продукт 350",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0351",
+      "name": "Продукт 351",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0352",
+      "name": "Продукт 352",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0353",
+      "name": "Продукт 353",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0354",
+      "name": "Продукт 354",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0355",
+      "name": "Продукт 355",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0356",
+      "name": "Продукт 356",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0357",
+      "name": "Продукт 357",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0358",
+      "name": "Продукт 358",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0359",
+      "name": "Продукт 359",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0360",
+      "name": "Продукт 360",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0361",
+      "name": "Продукт 361",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0362",
+      "name": "Продукт 362",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0363",
+      "name": "Продукт 363",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0364",
+      "name": "Продукт 364",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0365",
+      "name": "Продукт 365",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0366",
+      "name": "Продукт 366",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0367",
+      "name": "Продукт 367",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0368",
+      "name": "Продукт 368",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0369",
+      "name": "Продукт 369",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0370",
+      "name": "Продукт 370",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0371",
+      "name": "Продукт 371",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0372",
+      "name": "Продукт 372",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0373",
+      "name": "Продукт 373",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0374",
+      "name": "Продукт 374",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0375",
+      "name": "Продукт 375",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0376",
+      "name": "Продукт 376",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0377",
+      "name": "Продукт 377",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0378",
+      "name": "Продукт 378",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0379",
+      "name": "Продукт 379",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0380",
+      "name": "Продукт 380",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0381",
+      "name": "Продукт 381",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0382",
+      "name": "Продукт 382",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0383",
+      "name": "Продукт 383",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0384",
+      "name": "Продукт 384",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0385",
+      "name": "Продукт 385",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0386",
+      "name": "Продукт 386",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0387",
+      "name": "Продукт 387",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0388",
+      "name": "Продукт 388",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0389",
+      "name": "Продукт 389",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0390",
+      "name": "Продукт 390",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0391",
+      "name": "Продукт 391",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0392",
+      "name": "Продукт 392",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0393",
+      "name": "Продукт 393",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0394",
+      "name": "Продукт 394",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0395",
+      "name": "Продукт 395",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0396",
+      "name": "Продукт 396",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0397",
+      "name": "Продукт 397",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0398",
+      "name": "Продукт 398",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0399",
+      "name": "Продукт 399",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0400",
+      "name": "Продукт 400",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0401",
+      "name": "Продукт 401",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0402",
+      "name": "Продукт 402",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0403",
+      "name": "Продукт 403",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0404",
+      "name": "Продукт 404",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0405",
+      "name": "Продукт 405",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0406",
+      "name": "Продукт 406",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0407",
+      "name": "Продукт 407",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0408",
+      "name": "Продукт 408",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0409",
+      "name": "Продукт 409",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0410",
+      "name": "Продукт 410",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0411",
+      "name": "Продукт 411",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0412",
+      "name": "Продукт 412",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0413",
+      "name": "Продукт 413",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0414",
+      "name": "Продукт 414",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0415",
+      "name": "Продукт 415",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0416",
+      "name": "Продукт 416",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0417",
+      "name": "Продукт 417",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0418",
+      "name": "Продукт 418",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0419",
+      "name": "Продукт 419",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0420",
+      "name": "Продукт 420",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0421",
+      "name": "Продукт 421",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0422",
+      "name": "Продукт 422",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0423",
+      "name": "Продукт 423",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0424",
+      "name": "Продукт 424",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0425",
+      "name": "Продукт 425",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0426",
+      "name": "Продукт 426",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0427",
+      "name": "Продукт 427",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0428",
+      "name": "Продукт 428",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0429",
+      "name": "Продукт 429",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0430",
+      "name": "Продукт 430",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0431",
+      "name": "Продукт 431",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0432",
+      "name": "Продукт 432",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0433",
+      "name": "Продукт 433",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0434",
+      "name": "Продукт 434",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0435",
+      "name": "Продукт 435",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0436",
+      "name": "Продукт 436",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0437",
+      "name": "Продукт 437",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0438",
+      "name": "Продукт 438",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0439",
+      "name": "Продукт 439",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0440",
+      "name": "Продукт 440",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0441",
+      "name": "Продукт 441",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0442",
+      "name": "Продукт 442",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0443",
+      "name": "Продукт 443",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0444",
+      "name": "Продукт 444",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0445",
+      "name": "Продукт 445",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0446",
+      "name": "Продукт 446",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0447",
+      "name": "Продукт 447",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0448",
+      "name": "Продукт 448",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0449",
+      "name": "Продукт 449",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0450",
+      "name": "Продукт 450",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0451",
+      "name": "Продукт 451",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0452",
+      "name": "Продукт 452",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0453",
+      "name": "Продукт 453",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0454",
+      "name": "Продукт 454",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0455",
+      "name": "Продукт 455",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0456",
+      "name": "Продукт 456",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0457",
+      "name": "Продукт 457",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0458",
+      "name": "Продукт 458",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0459",
+      "name": "Продукт 459",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0460",
+      "name": "Продукт 460",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0461",
+      "name": "Продукт 461",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0462",
+      "name": "Продукт 462",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0463",
+      "name": "Продукт 463",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0464",
+      "name": "Продукт 464",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0465",
+      "name": "Продукт 465",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0466",
+      "name": "Продукт 466",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0467",
+      "name": "Продукт 467",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0468",
+      "name": "Продукт 468",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0469",
+      "name": "Продукт 469",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0470",
+      "name": "Продукт 470",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0471",
+      "name": "Продукт 471",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0472",
+      "name": "Продукт 472",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0473",
+      "name": "Продукт 473",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0474",
+      "name": "Продукт 474",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0475",
+      "name": "Продукт 475",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0476",
+      "name": "Продукт 476",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0477",
+      "name": "Продукт 477",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0478",
+      "name": "Продукт 478",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0479",
+      "name": "Продукт 479",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0480",
+      "name": "Продукт 480",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0481",
+      "name": "Продукт 481",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0482",
+      "name": "Продукт 482",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0483",
+      "name": "Продукт 483",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0484",
+      "name": "Продукт 484",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0485",
+      "name": "Продукт 485",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0486",
+      "name": "Продукт 486",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0487",
+      "name": "Продукт 487",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0488",
+      "name": "Продукт 488",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0489",
+      "name": "Продукт 489",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0490",
+      "name": "Продукт 490",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0491",
+      "name": "Продукт 491",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0492",
+      "name": "Продукт 492",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0493",
+      "name": "Продукт 493",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0494",
+      "name": "Продукт 494",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0495",
+      "name": "Продукт 495",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0496",
+      "name": "Продукт 496",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0497",
+      "name": "Продукт 497",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0498",
+      "name": "Продукт 498",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0499",
+      "name": "Продукт 499",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0500",
+      "name": "Продукт 500",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0501",
+      "name": "Продукт 501",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0502",
+      "name": "Продукт 502",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0503",
+      "name": "Продукт 503",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0504",
+      "name": "Продукт 504",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0505",
+      "name": "Продукт 505",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0506",
+      "name": "Продукт 506",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0507",
+      "name": "Продукт 507",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0508",
+      "name": "Продукт 508",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0509",
+      "name": "Продукт 509",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0510",
+      "name": "Продукт 510",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0511",
+      "name": "Продукт 511",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0512",
+      "name": "Продукт 512",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0513",
+      "name": "Продукт 513",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0514",
+      "name": "Продукт 514",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0515",
+      "name": "Продукт 515",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0516",
+      "name": "Продукт 516",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0517",
+      "name": "Продукт 517",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0518",
+      "name": "Продукт 518",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0519",
+      "name": "Продукт 519",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0520",
+      "name": "Продукт 520",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0521",
+      "name": "Продукт 521",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0522",
+      "name": "Продукт 522",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0523",
+      "name": "Продукт 523",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0524",
+      "name": "Продукт 524",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0525",
+      "name": "Продукт 525",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0526",
+      "name": "Продукт 526",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0527",
+      "name": "Продукт 527",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0528",
+      "name": "Продукт 528",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0529",
+      "name": "Продукт 529",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0530",
+      "name": "Продукт 530",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0531",
+      "name": "Продукт 531",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0532",
+      "name": "Продукт 532",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0533",
+      "name": "Продукт 533",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0534",
+      "name": "Продукт 534",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0535",
+      "name": "Продукт 535",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0536",
+      "name": "Продукт 536",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0537",
+      "name": "Продукт 537",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0538",
+      "name": "Продукт 538",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0539",
+      "name": "Продукт 539",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0540",
+      "name": "Продукт 540",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0541",
+      "name": "Продукт 541",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0542",
+      "name": "Продукт 542",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0543",
+      "name": "Продукт 543",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0544",
+      "name": "Продукт 544",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0545",
+      "name": "Продукт 545",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0546",
+      "name": "Продукт 546",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0547",
+      "name": "Продукт 547",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0548",
+      "name": "Продукт 548",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0549",
+      "name": "Продукт 549",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0550",
+      "name": "Продукт 550",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0551",
+      "name": "Продукт 551",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0552",
+      "name": "Продукт 552",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0553",
+      "name": "Продукт 553",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0554",
+      "name": "Продукт 554",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0555",
+      "name": "Продукт 555",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0556",
+      "name": "Продукт 556",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0557",
+      "name": "Продукт 557",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0558",
+      "name": "Продукт 558",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0559",
+      "name": "Продукт 559",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0560",
+      "name": "Продукт 560",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0561",
+      "name": "Продукт 561",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0562",
+      "name": "Продукт 562",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0563",
+      "name": "Продукт 563",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0564",
+      "name": "Продукт 564",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0565",
+      "name": "Продукт 565",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0566",
+      "name": "Продукт 566",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0567",
+      "name": "Продукт 567",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0568",
+      "name": "Продукт 568",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0569",
+      "name": "Продукт 569",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0570",
+      "name": "Продукт 570",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0571",
+      "name": "Продукт 571",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0572",
+      "name": "Продукт 572",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0573",
+      "name": "Продукт 573",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0574",
+      "name": "Продукт 574",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0575",
+      "name": "Продукт 575",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0576",
+      "name": "Продукт 576",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0577",
+      "name": "Продукт 577",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0578",
+      "name": "Продукт 578",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0579",
+      "name": "Продукт 579",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0580",
+      "name": "Продукт 580",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0581",
+      "name": "Продукт 581",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0582",
+      "name": "Продукт 582",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0583",
+      "name": "Продукт 583",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0584",
+      "name": "Продукт 584",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0585",
+      "name": "Продукт 585",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0586",
+      "name": "Продукт 586",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0587",
+      "name": "Продукт 587",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0588",
+      "name": "Продукт 588",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0589",
+      "name": "Продукт 589",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0590",
+      "name": "Продукт 590",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0591",
+      "name": "Продукт 591",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0592",
+      "name": "Продукт 592",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0593",
+      "name": "Продукт 593",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0594",
+      "name": "Продукт 594",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0595",
+      "name": "Продукт 595",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0596",
+      "name": "Продукт 596",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0597",
+      "name": "Продукт 597",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0598",
+      "name": "Продукт 598",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0599",
+      "name": "Продукт 599",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0600",
+      "name": "Продукт 600",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0601",
+      "name": "Продукт 601",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0602",
+      "name": "Продукт 602",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0603",
+      "name": "Продукт 603",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0604",
+      "name": "Продукт 604",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0605",
+      "name": "Продукт 605",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0606",
+      "name": "Продукт 606",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0607",
+      "name": "Продукт 607",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0608",
+      "name": "Продукт 608",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0609",
+      "name": "Продукт 609",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0610",
+      "name": "Продукт 610",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0611",
+      "name": "Продукт 611",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0612",
+      "name": "Продукт 612",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0613",
+      "name": "Продукт 613",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0614",
+      "name": "Продукт 614",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0615",
+      "name": "Продукт 615",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0616",
+      "name": "Продукт 616",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0617",
+      "name": "Продукт 617",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0618",
+      "name": "Продукт 618",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0619",
+      "name": "Продукт 619",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0620",
+      "name": "Продукт 620",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0621",
+      "name": "Продукт 621",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0622",
+      "name": "Продукт 622",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0623",
+      "name": "Продукт 623",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0624",
+      "name": "Продукт 624",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0625",
+      "name": "Продукт 625",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0626",
+      "name": "Продукт 626",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0627",
+      "name": "Продукт 627",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0628",
+      "name": "Продукт 628",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0629",
+      "name": "Продукт 629",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0630",
+      "name": "Продукт 630",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0631",
+      "name": "Продукт 631",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0632",
+      "name": "Продукт 632",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0633",
+      "name": "Продукт 633",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0634",
+      "name": "Продукт 634",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0635",
+      "name": "Продукт 635",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0636",
+      "name": "Продукт 636",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0637",
+      "name": "Продукт 637",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0638",
+      "name": "Продукт 638",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0639",
+      "name": "Продукт 639",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0640",
+      "name": "Продукт 640",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0641",
+      "name": "Продукт 641",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0642",
+      "name": "Продукт 642",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0643",
+      "name": "Продукт 643",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0644",
+      "name": "Продукт 644",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0645",
+      "name": "Продукт 645",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0646",
+      "name": "Продукт 646",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0647",
+      "name": "Продукт 647",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0648",
+      "name": "Продукт 648",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0649",
+      "name": "Продукт 649",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0650",
+      "name": "Продукт 650",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0651",
+      "name": "Продукт 651",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0652",
+      "name": "Продукт 652",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0653",
+      "name": "Продукт 653",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0654",
+      "name": "Продукт 654",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0655",
+      "name": "Продукт 655",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0656",
+      "name": "Продукт 656",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0657",
+      "name": "Продукт 657",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0658",
+      "name": "Продукт 658",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0659",
+      "name": "Продукт 659",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0660",
+      "name": "Продукт 660",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0661",
+      "name": "Продукт 661",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0662",
+      "name": "Продукт 662",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0663",
+      "name": "Продукт 663",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0664",
+      "name": "Продукт 664",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0665",
+      "name": "Продукт 665",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0666",
+      "name": "Продукт 666",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0667",
+      "name": "Продукт 667",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0668",
+      "name": "Продукт 668",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0669",
+      "name": "Продукт 669",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0670",
+      "name": "Продукт 670",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0671",
+      "name": "Продукт 671",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0672",
+      "name": "Продукт 672",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0673",
+      "name": "Продукт 673",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0674",
+      "name": "Продукт 674",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0675",
+      "name": "Продукт 675",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0676",
+      "name": "Продукт 676",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0677",
+      "name": "Продукт 677",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0678",
+      "name": "Продукт 678",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0679",
+      "name": "Продукт 679",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0680",
+      "name": "Продукт 680",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0681",
+      "name": "Продукт 681",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0682",
+      "name": "Продукт 682",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0683",
+      "name": "Продукт 683",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0684",
+      "name": "Продукт 684",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0685",
+      "name": "Продукт 685",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0686",
+      "name": "Продукт 686",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0687",
+      "name": "Продукт 687",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0688",
+      "name": "Продукт 688",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0689",
+      "name": "Продукт 689",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0690",
+      "name": "Продукт 690",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0691",
+      "name": "Продукт 691",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0692",
+      "name": "Продукт 692",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0693",
+      "name": "Продукт 693",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0694",
+      "name": "Продукт 694",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0695",
+      "name": "Продукт 695",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0696",
+      "name": "Продукт 696",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0697",
+      "name": "Продукт 697",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0698",
+      "name": "Продукт 698",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0699",
+      "name": "Продукт 699",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0700",
+      "name": "Продукт 700",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0701",
+      "name": "Продукт 701",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0702",
+      "name": "Продукт 702",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0703",
+      "name": "Продукт 703",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0704",
+      "name": "Продукт 704",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0705",
+      "name": "Продукт 705",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0706",
+      "name": "Продукт 706",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0707",
+      "name": "Продукт 707",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0708",
+      "name": "Продукт 708",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0709",
+      "name": "Продукт 709",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0710",
+      "name": "Продукт 710",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0711",
+      "name": "Продукт 711",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0712",
+      "name": "Продукт 712",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0713",
+      "name": "Продукт 713",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0714",
+      "name": "Продукт 714",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0715",
+      "name": "Продукт 715",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0716",
+      "name": "Продукт 716",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0717",
+      "name": "Продукт 717",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0718",
+      "name": "Продукт 718",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0719",
+      "name": "Продукт 719",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0720",
+      "name": "Продукт 720",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0721",
+      "name": "Продукт 721",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0722",
+      "name": "Продукт 722",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0723",
+      "name": "Продукт 723",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0724",
+      "name": "Продукт 724",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0725",
+      "name": "Продукт 725",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0726",
+      "name": "Продукт 726",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0727",
+      "name": "Продукт 727",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0728",
+      "name": "Продукт 728",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0729",
+      "name": "Продукт 729",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0730",
+      "name": "Продукт 730",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0731",
+      "name": "Продукт 731",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0732",
+      "name": "Продукт 732",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0733",
+      "name": "Продукт 733",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0734",
+      "name": "Продукт 734",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0735",
+      "name": "Продукт 735",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0736",
+      "name": "Продукт 736",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0737",
+      "name": "Продукт 737",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0738",
+      "name": "Продукт 738",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0739",
+      "name": "Продукт 739",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0740",
+      "name": "Продукт 740",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0741",
+      "name": "Продукт 741",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0742",
+      "name": "Продукт 742",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0743",
+      "name": "Продукт 743",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0744",
+      "name": "Продукт 744",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0745",
+      "name": "Продукт 745",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0746",
+      "name": "Продукт 746",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0747",
+      "name": "Продукт 747",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0748",
+      "name": "Продукт 748",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0749",
+      "name": "Продукт 749",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0750",
+      "name": "Продукт 750",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0751",
+      "name": "Продукт 751",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0752",
+      "name": "Продукт 752",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0753",
+      "name": "Продукт 753",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0754",
+      "name": "Продукт 754",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0755",
+      "name": "Продукт 755",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0756",
+      "name": "Продукт 756",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0757",
+      "name": "Продукт 757",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0758",
+      "name": "Продукт 758",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0759",
+      "name": "Продукт 759",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0760",
+      "name": "Продукт 760",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0761",
+      "name": "Продукт 761",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0762",
+      "name": "Продукт 762",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0763",
+      "name": "Продукт 763",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0764",
+      "name": "Продукт 764",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0765",
+      "name": "Продукт 765",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0766",
+      "name": "Продукт 766",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0767",
+      "name": "Продукт 767",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0768",
+      "name": "Продукт 768",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0769",
+      "name": "Продукт 769",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0770",
+      "name": "Продукт 770",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0771",
+      "name": "Продукт 771",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0772",
+      "name": "Продукт 772",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0773",
+      "name": "Продукт 773",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0774",
+      "name": "Продукт 774",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0775",
+      "name": "Продукт 775",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0776",
+      "name": "Продукт 776",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0777",
+      "name": "Продукт 777",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0778",
+      "name": "Продукт 778",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0779",
+      "name": "Продукт 779",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0780",
+      "name": "Продукт 780",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0781",
+      "name": "Продукт 781",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0782",
+      "name": "Продукт 782",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0783",
+      "name": "Продукт 783",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0784",
+      "name": "Продукт 784",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0785",
+      "name": "Продукт 785",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0786",
+      "name": "Продукт 786",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0787",
+      "name": "Продукт 787",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0788",
+      "name": "Продукт 788",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0789",
+      "name": "Продукт 789",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0790",
+      "name": "Продукт 790",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0791",
+      "name": "Продукт 791",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0792",
+      "name": "Продукт 792",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0793",
+      "name": "Продукт 793",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0794",
+      "name": "Продукт 794",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0795",
+      "name": "Продукт 795",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0796",
+      "name": "Продукт 796",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0797",
+      "name": "Продукт 797",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0798",
+      "name": "Продукт 798",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0799",
+      "name": "Продукт 799",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0800",
+      "name": "Продукт 800",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0801",
+      "name": "Продукт 801",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0802",
+      "name": "Продукт 802",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0803",
+      "name": "Продукт 803",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0804",
+      "name": "Продукт 804",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0805",
+      "name": "Продукт 805",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0806",
+      "name": "Продукт 806",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0807",
+      "name": "Продукт 807",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0808",
+      "name": "Продукт 808",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0809",
+      "name": "Продукт 809",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0810",
+      "name": "Продукт 810",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0811",
+      "name": "Продукт 811",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0812",
+      "name": "Продукт 812",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0813",
+      "name": "Продукт 813",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0814",
+      "name": "Продукт 814",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0815",
+      "name": "Продукт 815",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0816",
+      "name": "Продукт 816",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0817",
+      "name": "Продукт 817",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0818",
+      "name": "Продукт 818",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0819",
+      "name": "Продукт 819",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0820",
+      "name": "Продукт 820",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0821",
+      "name": "Продукт 821",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0822",
+      "name": "Продукт 822",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0823",
+      "name": "Продукт 823",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0824",
+      "name": "Продукт 824",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0825",
+      "name": "Продукт 825",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0826",
+      "name": "Продукт 826",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0827",
+      "name": "Продукт 827",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0828",
+      "name": "Продукт 828",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0829",
+      "name": "Продукт 829",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0830",
+      "name": "Продукт 830",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0831",
+      "name": "Продукт 831",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0832",
+      "name": "Продукт 832",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0833",
+      "name": "Продукт 833",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0834",
+      "name": "Продукт 834",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0835",
+      "name": "Продукт 835",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0836",
+      "name": "Продукт 836",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0837",
+      "name": "Продукт 837",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0838",
+      "name": "Продукт 838",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0839",
+      "name": "Продукт 839",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0840",
+      "name": "Продукт 840",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0841",
+      "name": "Продукт 841",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0842",
+      "name": "Продукт 842",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0843",
+      "name": "Продукт 843",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0844",
+      "name": "Продукт 844",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0845",
+      "name": "Продукт 845",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0846",
+      "name": "Продукт 846",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0847",
+      "name": "Продукт 847",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0848",
+      "name": "Продукт 848",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0849",
+      "name": "Продукт 849",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0850",
+      "name": "Продукт 850",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0851",
+      "name": "Продукт 851",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0852",
+      "name": "Продукт 852",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0853",
+      "name": "Продукт 853",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0854",
+      "name": "Продукт 854",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0855",
+      "name": "Продукт 855",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0856",
+      "name": "Продукт 856",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0857",
+      "name": "Продукт 857",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0858",
+      "name": "Продукт 858",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0859",
+      "name": "Продукт 859",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0860",
+      "name": "Продукт 860",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0861",
+      "name": "Продукт 861",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0862",
+      "name": "Продукт 862",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0863",
+      "name": "Продукт 863",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0864",
+      "name": "Продукт 864",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0865",
+      "name": "Продукт 865",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0866",
+      "name": "Продукт 866",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0867",
+      "name": "Продукт 867",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0868",
+      "name": "Продукт 868",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0869",
+      "name": "Продукт 869",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0870",
+      "name": "Продукт 870",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0871",
+      "name": "Продукт 871",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0872",
+      "name": "Продукт 872",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0873",
+      "name": "Продукт 873",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0874",
+      "name": "Продукт 874",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0875",
+      "name": "Продукт 875",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0876",
+      "name": "Продукт 876",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0877",
+      "name": "Продукт 877",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0878",
+      "name": "Продукт 878",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0879",
+      "name": "Продукт 879",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0880",
+      "name": "Продукт 880",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0881",
+      "name": "Продукт 881",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0882",
+      "name": "Продукт 882",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0883",
+      "name": "Продукт 883",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0884",
+      "name": "Продукт 884",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0885",
+      "name": "Продукт 885",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0886",
+      "name": "Продукт 886",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0887",
+      "name": "Продукт 887",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0888",
+      "name": "Продукт 888",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0889",
+      "name": "Продукт 889",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0890",
+      "name": "Продукт 890",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0891",
+      "name": "Продукт 891",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0892",
+      "name": "Продукт 892",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0893",
+      "name": "Продукт 893",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0894",
+      "name": "Продукт 894",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0895",
+      "name": "Продукт 895",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0896",
+      "name": "Продукт 896",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0897",
+      "name": "Продукт 897",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0898",
+      "name": "Продукт 898",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0899",
+      "name": "Продукт 899",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0900",
+      "name": "Продукт 900",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0901",
+      "name": "Продукт 901",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0902",
+      "name": "Продукт 902",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0903",
+      "name": "Продукт 903",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0904",
+      "name": "Продукт 904",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0905",
+      "name": "Продукт 905",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0906",
+      "name": "Продукт 906",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0907",
+      "name": "Продукт 907",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0908",
+      "name": "Продукт 908",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0909",
+      "name": "Продукт 909",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0910",
+      "name": "Продукт 910",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0911",
+      "name": "Продукт 911",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0912",
+      "name": "Продукт 912",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0913",
+      "name": "Продукт 913",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0914",
+      "name": "Продукт 914",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0915",
+      "name": "Продукт 915",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0916",
+      "name": "Продукт 916",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0917",
+      "name": "Продукт 917",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0918",
+      "name": "Продукт 918",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0919",
+      "name": "Продукт 919",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0920",
+      "name": "Продукт 920",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0921",
+      "name": "Продукт 921",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0922",
+      "name": "Продукт 922",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0923",
+      "name": "Продукт 923",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0924",
+      "name": "Продукт 924",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0925",
+      "name": "Продукт 925",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0926",
+      "name": "Продукт 926",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0927",
+      "name": "Продукт 927",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0928",
+      "name": "Продукт 928",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0929",
+      "name": "Продукт 929",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0930",
+      "name": "Продукт 930",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0931",
+      "name": "Продукт 931",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0932",
+      "name": "Продукт 932",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0933",
+      "name": "Продукт 933",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0934",
+      "name": "Продукт 934",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0935",
+      "name": "Продукт 935",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0936",
+      "name": "Продукт 936",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0937",
+      "name": "Продукт 937",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0938",
+      "name": "Продукт 938",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0939",
+      "name": "Продукт 939",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0940",
+      "name": "Продукт 940",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0941",
+      "name": "Продукт 941",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0942",
+      "name": "Продукт 942",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0943",
+      "name": "Продукт 943",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0944",
+      "name": "Продукт 944",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0945",
+      "name": "Продукт 945",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0946",
+      "name": "Продукт 946",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0947",
+      "name": "Продукт 947",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0948",
+      "name": "Продукт 948",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0949",
+      "name": "Продукт 949",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0950",
+      "name": "Продукт 950",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0951",
+      "name": "Продукт 951",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0952",
+      "name": "Продукт 952",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0953",
+      "name": "Продукт 953",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0954",
+      "name": "Продукт 954",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0955",
+      "name": "Продукт 955",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0956",
+      "name": "Продукт 956",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0957",
+      "name": "Продукт 957",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0958",
+      "name": "Продукт 958",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0959",
+      "name": "Продукт 959",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0960",
+      "name": "Продукт 960",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0961",
+      "name": "Продукт 961",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0962",
+      "name": "Продукт 962",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0963",
+      "name": "Продукт 963",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0964",
+      "name": "Продукт 964",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0965",
+      "name": "Продукт 965",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0966",
+      "name": "Продукт 966",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0967",
+      "name": "Продукт 967",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0968",
+      "name": "Продукт 968",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0969",
+      "name": "Продукт 969",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU0970",
+      "name": "Продукт 970",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU0971",
+      "name": "Продукт 971",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU0972",
+      "name": "Продукт 972",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU0973",
+      "name": "Продукт 973",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU0974",
+      "name": "Продукт 974",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU0975",
+      "name": "Продукт 975",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU0976",
+      "name": "Продукт 976",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU0977",
+      "name": "Продукт 977",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU0978",
+      "name": "Продукт 978",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU0979",
+      "name": "Продукт 979",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU0980",
+      "name": "Продукт 980",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU0981",
+      "name": "Продукт 981",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU0982",
+      "name": "Продукт 982",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU0983",
+      "name": "Продукт 983",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU0984",
+      "name": "Продукт 984",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU0985",
+      "name": "Продукт 985",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU0986",
+      "name": "Продукт 986",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU0987",
+      "name": "Продукт 987",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU0988",
+      "name": "Продукт 988",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU0989",
+      "name": "Продукт 989",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU0990",
+      "name": "Продукт 990",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU0991",
+      "name": "Продукт 991",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU0992",
+      "name": "Продукт 992",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU0993",
+      "name": "Продукт 993",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU0994",
+      "name": "Продукт 994",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU0995",
+      "name": "Продукт 995",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU0996",
+      "name": "Продукт 996",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU0997",
+      "name": "Продукт 997",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU0998",
+      "name": "Продукт 998",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU0999",
+      "name": "Продукт 999",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1000",
+      "name": "Продукт 1000",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1001",
+      "name": "Продукт 1001",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1002",
+      "name": "Продукт 1002",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1003",
+      "name": "Продукт 1003",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1004",
+      "name": "Продукт 1004",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1005",
+      "name": "Продукт 1005",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1006",
+      "name": "Продукт 1006",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1007",
+      "name": "Продукт 1007",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1008",
+      "name": "Продукт 1008",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1009",
+      "name": "Продукт 1009",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1010",
+      "name": "Продукт 1010",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1011",
+      "name": "Продукт 1011",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1012",
+      "name": "Продукт 1012",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1013",
+      "name": "Продукт 1013",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1014",
+      "name": "Продукт 1014",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1015",
+      "name": "Продукт 1015",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1016",
+      "name": "Продукт 1016",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1017",
+      "name": "Продукт 1017",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1018",
+      "name": "Продукт 1018",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1019",
+      "name": "Продукт 1019",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1020",
+      "name": "Продукт 1020",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1021",
+      "name": "Продукт 1021",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1022",
+      "name": "Продукт 1022",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1023",
+      "name": "Продукт 1023",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1024",
+      "name": "Продукт 1024",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1025",
+      "name": "Продукт 1025",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1026",
+      "name": "Продукт 1026",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1027",
+      "name": "Продукт 1027",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1028",
+      "name": "Продукт 1028",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1029",
+      "name": "Продукт 1029",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1030",
+      "name": "Продукт 1030",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1031",
+      "name": "Продукт 1031",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1032",
+      "name": "Продукт 1032",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1033",
+      "name": "Продукт 1033",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1034",
+      "name": "Продукт 1034",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1035",
+      "name": "Продукт 1035",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1036",
+      "name": "Продукт 1036",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1037",
+      "name": "Продукт 1037",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1038",
+      "name": "Продукт 1038",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1039",
+      "name": "Продукт 1039",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1040",
+      "name": "Продукт 1040",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1041",
+      "name": "Продукт 1041",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1042",
+      "name": "Продукт 1042",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1043",
+      "name": "Продукт 1043",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1044",
+      "name": "Продукт 1044",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1045",
+      "name": "Продукт 1045",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1046",
+      "name": "Продукт 1046",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1047",
+      "name": "Продукт 1047",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1048",
+      "name": "Продукт 1048",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1049",
+      "name": "Продукт 1049",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1050",
+      "name": "Продукт 1050",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1051",
+      "name": "Продукт 1051",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1052",
+      "name": "Продукт 1052",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1053",
+      "name": "Продукт 1053",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1054",
+      "name": "Продукт 1054",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1055",
+      "name": "Продукт 1055",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1056",
+      "name": "Продукт 1056",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1057",
+      "name": "Продукт 1057",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1058",
+      "name": "Продукт 1058",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1059",
+      "name": "Продукт 1059",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1060",
+      "name": "Продукт 1060",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1061",
+      "name": "Продукт 1061",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1062",
+      "name": "Продукт 1062",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1063",
+      "name": "Продукт 1063",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1064",
+      "name": "Продукт 1064",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1065",
+      "name": "Продукт 1065",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1066",
+      "name": "Продукт 1066",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1067",
+      "name": "Продукт 1067",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1068",
+      "name": "Продукт 1068",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1069",
+      "name": "Продукт 1069",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1070",
+      "name": "Продукт 1070",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1071",
+      "name": "Продукт 1071",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1072",
+      "name": "Продукт 1072",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1073",
+      "name": "Продукт 1073",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1074",
+      "name": "Продукт 1074",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1075",
+      "name": "Продукт 1075",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1076",
+      "name": "Продукт 1076",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1077",
+      "name": "Продукт 1077",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1078",
+      "name": "Продукт 1078",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1079",
+      "name": "Продукт 1079",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1080",
+      "name": "Продукт 1080",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1081",
+      "name": "Продукт 1081",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1082",
+      "name": "Продукт 1082",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1083",
+      "name": "Продукт 1083",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1084",
+      "name": "Продукт 1084",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1085",
+      "name": "Продукт 1085",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1086",
+      "name": "Продукт 1086",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1087",
+      "name": "Продукт 1087",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1088",
+      "name": "Продукт 1088",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1089",
+      "name": "Продукт 1089",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1090",
+      "name": "Продукт 1090",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1091",
+      "name": "Продукт 1091",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1092",
+      "name": "Продукт 1092",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1093",
+      "name": "Продукт 1093",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1094",
+      "name": "Продукт 1094",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1095",
+      "name": "Продукт 1095",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1096",
+      "name": "Продукт 1096",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1097",
+      "name": "Продукт 1097",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1098",
+      "name": "Продукт 1098",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1099",
+      "name": "Продукт 1099",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1100",
+      "name": "Продукт 1100",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1101",
+      "name": "Продукт 1101",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1102",
+      "name": "Продукт 1102",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1103",
+      "name": "Продукт 1103",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1104",
+      "name": "Продукт 1104",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1105",
+      "name": "Продукт 1105",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1106",
+      "name": "Продукт 1106",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1107",
+      "name": "Продукт 1107",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1108",
+      "name": "Продукт 1108",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1109",
+      "name": "Продукт 1109",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1110",
+      "name": "Продукт 1110",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1111",
+      "name": "Продукт 1111",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1112",
+      "name": "Продукт 1112",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1113",
+      "name": "Продукт 1113",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1114",
+      "name": "Продукт 1114",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1115",
+      "name": "Продукт 1115",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1116",
+      "name": "Продукт 1116",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1117",
+      "name": "Продукт 1117",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1118",
+      "name": "Продукт 1118",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1119",
+      "name": "Продукт 1119",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1120",
+      "name": "Продукт 1120",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1121",
+      "name": "Продукт 1121",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1122",
+      "name": "Продукт 1122",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1123",
+      "name": "Продукт 1123",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1124",
+      "name": "Продукт 1124",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1125",
+      "name": "Продукт 1125",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1126",
+      "name": "Продукт 1126",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1127",
+      "name": "Продукт 1127",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1128",
+      "name": "Продукт 1128",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1129",
+      "name": "Продукт 1129",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1130",
+      "name": "Продукт 1130",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1131",
+      "name": "Продукт 1131",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1132",
+      "name": "Продукт 1132",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1133",
+      "name": "Продукт 1133",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1134",
+      "name": "Продукт 1134",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1135",
+      "name": "Продукт 1135",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1136",
+      "name": "Продукт 1136",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1137",
+      "name": "Продукт 1137",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1138",
+      "name": "Продукт 1138",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1139",
+      "name": "Продукт 1139",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1140",
+      "name": "Продукт 1140",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1141",
+      "name": "Продукт 1141",
+      "category": "Молочные продукты",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1142",
+      "name": "Продукт 1142",
+      "category": "Бакалея",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1143",
+      "name": "Продукт 1143",
+      "category": "Снеки",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1144",
+      "name": "Продукт 1144",
+      "category": "Напитки",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1145",
+      "name": "Продукт 1145",
+      "category": "Молочные продукты",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1146",
+      "name": "Продукт 1146",
+      "category": "Бакалея",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1147",
+      "name": "Продукт 1147",
+      "category": "Снеки",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1148",
+      "name": "Продукт 1148",
+      "category": "Напитки",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1149",
+      "name": "Продукт 1149",
+      "category": "Молочные продукты",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1150",
+      "name": "Продукт 1150",
+      "category": "Бакалея",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1151",
+      "name": "Продукт 1151",
+      "category": "Снеки",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1152",
+      "name": "Продукт 1152",
+      "category": "Напитки",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1153",
+      "name": "Продукт 1153",
+      "category": "Молочные продукты",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1154",
+      "name": "Продукт 1154",
+      "category": "Бакалея",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1155",
+      "name": "Продукт 1155",
+      "category": "Снеки",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1156",
+      "name": "Продукт 1156",
+      "category": "Напитки",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1157",
+      "name": "Продукт 1157",
+      "category": "Молочные продукты",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1158",
+      "name": "Продукт 1158",
+      "category": "Бакалея",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1159",
+      "name": "Продукт 1159",
+      "category": "Снеки",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1160",
+      "name": "Продукт 1160",
+      "category": "Напитки",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1161",
+      "name": "Продукт 1161",
+      "category": "Молочные продукты",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1162",
+      "name": "Продукт 1162",
+      "category": "Бакалея",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1163",
+      "name": "Продукт 1163",
+      "category": "Снеки",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1164",
+      "name": "Продукт 1164",
+      "category": "Напитки",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1165",
+      "name": "Продукт 1165",
+      "category": "Молочные продукты",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1166",
+      "name": "Продукт 1166",
+      "category": "Бакалея",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1167",
+      "name": "Продукт 1167",
+      "category": "Снеки",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1168",
+      "name": "Продукт 1168",
+      "category": "Напитки",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1169",
+      "name": "Продукт 1169",
+      "category": "Молочные продукты",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1170",
+      "name": "Продукт 1170",
+      "category": "Бакалея",
+      "brand": "Бренд 00"
+    },
+    {
+      "product_id": "SKU1171",
+      "name": "Продукт 1171",
+      "category": "Снеки",
+      "brand": "Бренд 01"
+    },
+    {
+      "product_id": "SKU1172",
+      "name": "Продукт 1172",
+      "category": "Напитки",
+      "brand": "Бренд 02"
+    },
+    {
+      "product_id": "SKU1173",
+      "name": "Продукт 1173",
+      "category": "Молочные продукты",
+      "brand": "Бренд 03"
+    },
+    {
+      "product_id": "SKU1174",
+      "name": "Продукт 1174",
+      "category": "Бакалея",
+      "brand": "Бренд 04"
+    },
+    {
+      "product_id": "SKU1175",
+      "name": "Продукт 1175",
+      "category": "Снеки",
+      "brand": "Бренд 05"
+    },
+    {
+      "product_id": "SKU1176",
+      "name": "Продукт 1176",
+      "category": "Напитки",
+      "brand": "Бренд 06"
+    },
+    {
+      "product_id": "SKU1177",
+      "name": "Продукт 1177",
+      "category": "Молочные продукты",
+      "brand": "Бренд 07"
+    },
+    {
+      "product_id": "SKU1178",
+      "name": "Продукт 1178",
+      "category": "Бакалея",
+      "brand": "Бренд 08"
+    },
+    {
+      "product_id": "SKU1179",
+      "name": "Продукт 1179",
+      "category": "Снеки",
+      "brand": "Бренд 09"
+    },
+    {
+      "product_id": "SKU1180",
+      "name": "Продукт 1180",
+      "category": "Напитки",
+      "brand": "Бренд 10"
+    },
+    {
+      "product_id": "SKU1181",
+      "name": "Продукт 1181",
+      "category": "Молочные продукты",
+      "brand": "Бренд 11"
+    },
+    {
+      "product_id": "SKU1182",
+      "name": "Продукт 1182",
+      "category": "Бакалея",
+      "brand": "Бренд 12"
+    },
+    {
+      "product_id": "SKU1183",
+      "name": "Продукт 1183",
+      "category": "Снеки",
+      "brand": "Бренд 13"
+    },
+    {
+      "product_id": "SKU1184",
+      "name": "Продукт 1184",
+      "category": "Напитки",
+      "brand": "Бренд 14"
+    },
+    {
+      "product_id": "SKU1185",
+      "name": "Продукт 1185",
+      "category": "Молочные продукты",
+      "brand": "Бренд 15"
+    },
+    {
+      "product_id": "SKU1186",
+      "name": "Продукт 1186",
+      "category": "Бакалея",
+      "brand": "Бренд 16"
+    },
+    {
+      "product_id": "SKU1187",
+      "name": "Продукт 1187",
+      "category": "Снеки",
+      "brand": "Бренд 17"
+    },
+    {
+      "product_id": "SKU1188",
+      "name": "Продукт 1188",
+      "category": "Напитки",
+      "brand": "Бренд 18"
+    },
+    {
+      "product_id": "SKU1189",
+      "name": "Продукт 1189",
+      "category": "Молочные продукты",
+      "brand": "Бренд 19"
+    },
+    {
+      "product_id": "SKU1190",
+      "name": "Продукт 1190",
+      "category": "Бакалея",
+      "brand": "Бренд 20"
+    },
+    {
+      "product_id": "SKU1191",
+      "name": "Продукт 1191",
+      "category": "Снеки",
+      "brand": "Бренд 21"
+    },
+    {
+      "product_id": "SKU1192",
+      "name": "Продукт 1192",
+      "category": "Напитки",
+      "brand": "Бренд 22"
+    },
+    {
+      "product_id": "SKU1193",
+      "name": "Продукт 1193",
+      "category": "Молочные продукты",
+      "brand": "Бренд 23"
+    },
+    {
+      "product_id": "SKU1194",
+      "name": "Продукт 1194",
+      "category": "Бакалея",
+      "brand": "Бренд 24"
+    },
+    {
+      "product_id": "SKU1195",
+      "name": "Продукт 1195",
+      "category": "Снеки",
+      "brand": "Бренд 25"
+    },
+    {
+      "product_id": "SKU1196",
+      "name": "Продукт 1196",
+      "category": "Напитки",
+      "brand": "Бренд 26"
+    },
+    {
+      "product_id": "SKU1197",
+      "name": "Продукт 1197",
+      "category": "Молочные продукты",
+      "brand": "Бренд 27"
+    },
+    {
+      "product_id": "SKU1198",
+      "name": "Продукт 1198",
+      "category": "Бакалея",
+      "brand": "Бренд 28"
+    },
+    {
+      "product_id": "SKU1199",
+      "name": "Продукт 1199",
+      "category": "Снеки",
+      "brand": "Бренд 29"
+    },
+    {
+      "product_id": "SKU1200",
+      "name": "Продукт 1200",
+      "category": "Напитки",
+      "brand": "Бренд 00"
+    }
+  ]
+}

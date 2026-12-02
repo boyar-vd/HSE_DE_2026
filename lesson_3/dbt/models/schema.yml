@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: demo_orders
+    description: "Учебная модель 1: одна строка — заказ. Приводит текст входной таблицы STG к integer, date и numeric, сохраняет таблицу demo.demo_orders."
+    columns:
+      - name: order_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+      - name: customer_id
+        description: "Идентификатор покупателя; одна строка заказа должна иметь покупателя."
+        data_tests: [not_null]
+      - name: order_date
+        description: "Дата заказа после приведения из текста."
+      - name: amount
+        description: "Сумма заказа после приведения к numeric(12,2)."
+  - name: demo_customer_totals
+    description: "Учебная модель 2: представление, одна строка — покупатель. Читает demo_orders через ref, считает число заказов и сумму amount."
+    columns:
+      - name: customer_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+      - name: order_count
+        description: "Количество строк заказов покупателя."
+      - name: total_amount
+        description: "Сумма amount всех заказов покупателя."

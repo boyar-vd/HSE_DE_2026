@@ -1,0 +1,35 @@
+name: hse_de_lesson_3
+services:
+  postgres:
+    image: postgres:15
+    ports: ["127.0.0.1:${POSTGRES_PORT:-15432}:5432"]
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?Create .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Create .env}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - orders_data:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  tools:
+    build: .
+    image: hse-de-lesson3-dbt:1.9.8
+    profiles: [tools]
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - ./dbt:/app/dbt
+      - ./scripts:/app/scripts:ro
+      - ./sql:/app/sql:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  orders_data:

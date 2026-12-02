@@ -1,0 +1,20 @@
+[
+  {
+    "package": "snapshot_001",
+    "snapshot_id": "calendar_001",
+    "promos": 6000,
+    "pairs": 12000
+  },
+  {
+    "package": "snapshot_002",
+    "snapshot_id": "calendar_002",
+    "promos": 6005,
+    "pairs": 12005
+  },
+  {
+    "package": "snapshot_003",
+    "snapshot_id": "calendar_003",
+    "promos": 6004,
+    "pairs": 12001
+  }
+]

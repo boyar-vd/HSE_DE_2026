@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: stg
+    description: "Внешний вход: три заказа, созданные SQL-инициализацией PostgreSQL."
+    schema: stg
+    tables:
+      - name: demo_orders

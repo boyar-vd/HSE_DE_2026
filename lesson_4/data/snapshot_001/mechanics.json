@@ -1,0 +1,21 @@
+{
+  "snapshot_id": "calendar_001",
+  "as_of": "2026-11-23T06:00:00Z",
+  "records": [
+    {
+      "mechanic_id": "M01",
+      "name": "Комбо продуктов",
+      "min_products": "3"
+    },
+    {
+      "mechanic_id": "M02",
+      "name": "Пара продуктов",
+      "min_products": "2"
+    },
+    {
+      "mechanic_id": "M03",
+      "name": "Скидка на продукт",
+      "min_products": "1"
+    }
+  ]
+}

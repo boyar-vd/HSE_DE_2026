@@ -1,0 +1,24 @@
+{
+  "snapshot_id": "calendar_001",
+  "as_of": "2026-11-23T06:00:00Z",
+  "mode": "full",
+  "complete": true,
+  "files": {
+    "calendar.json": {
+      "count": 6000,
+      "sha256": "9fafbc8a5f9742a08ae7e02379ad7c0e7657babc7853609ec1527b7ac5048ea3"
+    },
+    "products.json": {
+      "count": 1200,
+      "sha256": "45269e12affba7d1919958976c82413ffa56d8c0fa46a760393609752be12eea"
+    },
+    "retailers.json": {
+      "count": 40,
+      "sha256": "a24879fcaaf5ed972b0c49873aa8dc2c5931ed68812af9f168157d8ff196f503"
+    },
+    "mechanics.json": {
+      "count": 3,
+      "sha256": "7d95fc7cab1bbbdd480a371def30cd876a5521e5d481190bc63b77bff76675c5"
+    }
+  }
+}

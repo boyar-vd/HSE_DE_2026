@@ -1,0 +1,70 @@
+version: 2
+models:
+  - name: ods_calendar_archive
+    description: "Типизированные строки всех принятых полных пакетов: snapshot_id × promo_id × product_id. Рассчитывает ключ пары и row_hash."
+  - name: ods_calendar
+    description: "Текущие типизированные пары промо–продукт. Пакет выбирается через current_batch."
+    columns:
+      - name: product_id
+        description: "Ссылка на текущий справочник продуктов."
+        data_tests:
+          - relationships:
+              to: ref('ods_products')
+              field: product_id
+      - name: status
+        description: "Бизнес-статус, допустимы planned/approved/cancelled."
+        data_tests:
+          - accepted_values:
+              values: [planned, approved, cancelled]
+  - name: ods_promotions
+    description: "Уникальные заголовки текущих промо без повторов по продуктам."
+    columns:
+      - name: promo_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: ods_products
+    description: "Текущий справочник продуктов."
+    columns:
+      - name: product_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: ods_retailers
+    description: "Текущий справочник торговых сетей."
+    columns:
+      - name: retailer_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: ods_mechanics
+    description: "Текущий справочник механик: комбо, пара и одиночная скидка."
+    columns:
+      - name: mechanic_id
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: ods_products_archive
+    description: "Атрибуты продуктов по пакетам, сохраняющие знание на as_of."
+  - name: ods_retailers_archive
+    description: "Атрибуты сетей по пакетам, сохраняющие знание на as_of."
+  - name: dim_product
+    description: "Текущие атрибуты продукта и стабильный технический ключ DDS."
+  - name: dim_retailer
+    description: "Текущие атрибуты торговой сети и стабильный технический ключ DDS."
+  - name: fct_promo_products
+    description: "Представление SCD2-истории: одна строка — версия участия продукта в промо. Это не факт продажи."
+    columns:
+      - name: version_key
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: current_promo_products
+    description: "Только открытые версии SCD2, is_current=true."
+    columns:
+      - name: promo_product_key
+        description: "Ключ на уровне гранулярности модели; проверяем уникальность и отсутствие NULL."
+        data_tests: [unique, not_null]
+  - name: mart_marketing_calendar
+    description: "Текущий маркетинговый календарь: одна строка на промо, названия сети и механики, массивы продуктов. Включает planned, approved и cancelled."
+    columns:
+      - name: promo_id
+        description: "Ключ на уровне гранулярности витрины."
+        data_tests: [unique, not_null]
+      - name: product_count
+        description: "Количество продуктов в составе промо."

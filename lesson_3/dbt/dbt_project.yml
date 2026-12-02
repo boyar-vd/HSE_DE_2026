@@ -1,0 +1,12 @@
+name: marketing
+config-version: 2
+profile: marketing
+require-dbt-version: [">=1.9.0", "<1.10.0"]
+model-paths: [models]
+macro-paths: [macros]
+clean-targets: [target, logs]
+models:
+  marketing:
+    demo:
+      +schema: demo
+      +materialized: table

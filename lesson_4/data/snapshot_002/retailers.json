@@ -1,0 +1,206 @@
+{
+  "snapshot_id": "calendar_002",
+  "as_of": "2026-11-24T06:00:00Z",
+  "records": [
+    {
+      "retailer_id": "R001",
+      "name": "Сеть 01",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R002",
+      "name": "Сеть 02",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R003",
+      "name": "Сеть 03",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R004",
+      "name": "Сеть 04",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R005",
+      "name": "Сеть 05",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R006",
+      "name": "Сеть 06",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R007",
+      "name": "Сеть 07",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R008",
+      "name": "Сеть 08",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R009",
+      "name": "Сеть 09",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R010",
+      "name": "Сеть 10",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R011",
+      "name": "Сеть 11",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R012",
+      "name": "Сеть 12",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R013",
+      "name": "Сеть 13",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R014",
+      "name": "Сеть 14",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R015",
+      "name": "Сеть 15",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R016",
+      "name": "Сеть 16",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R017",
+      "name": "Сеть 17",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R018",
+      "name": "Сеть 18",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R019",
+      "name": "Сеть 19",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R020",
+      "name": "Сеть 20",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R021",
+      "name": "Сеть 21",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R022",
+      "name": "Сеть 22",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R023",
+      "name": "Сеть 23",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R024",
+      "name": "Сеть 24",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R025",
+      "name": "Сеть 25",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R026",
+      "name": "Сеть 26",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R027",
+      "name": "Сеть 27",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R028",
+      "name": "Сеть 28",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R029",
+      "name": "Сеть 29",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R030",
+      "name": "Сеть 30",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R031",
+      "name": "Сеть 31",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R032",
+      "name": "Сеть 32",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R033",
+      "name": "Сеть 33",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R034",
+      "name": "Сеть 34",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R035",
+      "name": "Сеть 35",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R036",
+      "name": "Сеть 36",
+      "region": "Москва"
+    },
+    {
+      "retailer_id": "R037",
+      "name": "Сеть 37",
+      "region": "Казань"
+    },
+    {
+      "retailer_id": "R038",
+      "name": "Сеть 38",
+      "region": "Тверь"
+    },
+    {
+      "retailer_id": "R039",
+      "name": "Сеть 39",
+      "region": "Сочи"
+    },
+    {
+      "retailer_id": "R040",
+      "name": "Сеть 40",
+      "region": "Москва"
+    }
+  ]
+}

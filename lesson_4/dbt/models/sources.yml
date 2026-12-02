@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: stg
+    description: "Входные таблицы PostgreSQL, которые заполняют SQL-инициализация и Python-загрузчик. Объявление source не загружает JSON."
+    schema: stg
+    tables:
+      - name: batches
+      - name: current_batch
+      - name: calendar
+      - name: products
+      - name: retailers
+      - name: mechanics
+      - name: demo_control
