@@ -1,0 +1,19 @@
+version: 2
+models:
+  - name: order_detail
+    description: Один заказ с количеством позиций
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: channel
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: [app, web, store]
+  - name: sales_daily
+    description: День × канал, оплаченные заказы и выручка
+    columns:
+      - name: order_date
+        data_tests: [not_null]
+      - name: channel
+        data_tests: [not_null]

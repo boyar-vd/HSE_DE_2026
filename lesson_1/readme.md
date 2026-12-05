@@ -1,30 +1,34 @@
-# Практика занятия 1 — пошаговая инструкция (macOS + Windows)
+# Практика занятия 1 — пошаговая инструкция
 
-**Цель:** поднять локальный стек Postgres + MinIO через Docker Compose, сгенерировать CSV с заказами, загрузить его в MinIO, затем переложить данные из MinIO в Postgres (схема `stg`), проверить результат в DBeaver.
+**Цель:** запустить PostgreSQL и MinIO через Docker Compose, сгенерировать CSV с 1000 заказами, загрузить его в MinIO, затем перенести данные в таблицу `stg.orders` PostgreSQL и проверить результат в DBeaver.
 
-**Что должно быть в итоге:**
-- 2 контейнера `Up (healthy)` — `de_postgres` и `de_minio`.
-- Bucket `landing-zone` в MinIO с файлом `orders/orders.csv` (1000 строк).
-- Таблица `stg.orders` в Postgres с 1000 строками.
-- DBeaver подключён и показывает данные.
+Сценарий: **Python на ноутбуке → CSV в MinIO → Python на ноутбуке → PostgreSQL → DBeaver**.
 
-**Что нужно установить заранее:** Docker Desktop, DBeaver Community, Python 3.10+.
+Нужны Docker Desktop, DBeaver Community и Python 3.10+. Команды Docker выполняем в терминале ноутбука из папки `lesson_1`; SQL — в DBeaver. Python-скрипты этого занятия запускаются на ноутбуке в виртуальном окружении.
 
-> **Обозначения в инструкции:**
-> - 🍎 — команда/путь для **macOS / Linux**
-> - 🪟 — команда/путь для **Windows** (cmd или PowerShell — указано отдельно)
-> - Если блок не помечен — команда одинаковая для обеих ОС.
+## Шаг 1. Проверьте Docker и откройте папку занятия
 
----
+Запустите Docker Desktop и дождитесь готовности Docker Engine. В терминале:
 
-## 📁 Структура проекта
-
+```bash
+docker version
+docker compose version
 ```
-lesson-1/
-├── .venv/                        ← создаётся на шаге 6, не коммитится
-├── .gitignore
-├── .env                          ← создаётся на шаге 2, не коммитится
+
+В `docker version` должны быть разделы Client и Server. Если Server недоступен, проверьте, запущен ли Docker Desktop. В Windows используйте Linux containers и WSL 2 backend.
+
+Из корня клонированного репозитория `HSE_DE_2026` перейдите в практику:
+
+```bash
+cd lesson_1
+```
+
+Структура папки:
+
+```text
+lesson_1/
 ├── .env.example
+├── .gitignore
 ├── docker-compose.yml
 ├── init/
 │   └── init.sql
@@ -34,153 +38,84 @@ lesson-1/
     └── requirements.txt
 ```
 
----
+`.env` и `.venv` создаются локально и в Git не публикуются.
 
-## Шаг 1. Проверить, что Docker Desktop запущен
+## Шаг 2. Создайте `.env` и проверьте подключения
 
-1. Откройте **Docker Desktop**.
-   - 🍎 Launchpad → Docker.
-   - 🪟 Пуск → Docker Desktop.
-2. Дождитесь зелёного индикатора «Engine running» в левом нижнем углу (30–60 секунд при первом запуске).
-3. В терминале проверьте:
+Скопируйте пример, если `.env` ещё нет.
+
+**macOS / Linux:**
 
 ```bash
-docker --version
-docker compose version
-```
-
-Обе команды должны вывести версии без ошибок. Если видите `Cannot connect to the Docker daemon` — Docker Desktop не запущен, вернитесь к пункту 1.
-
-> 🪟 **Windows:** используйте **PowerShell** или **Windows Terminal**. Если `docker` не найден — перезапустите терминал после установки Docker Desktop (PATH обновляется только в новых сессиях). Убедитесь, что Docker Desktop настроен на **WSL 2 backend** (Settings → General → «Use the WSL 2 based engine»).
-
----
-
-## Шаг 2. Создать `.env` из шаблона
-
-🍎 **macOS / Linux:**
-```bash
-cd lesson-1
 cp .env.example .env
 ```
 
-🪟 **Windows (PowerShell):**
+**Windows, PowerShell:**
+
 ```powershell
-cd lesson-1
 Copy-Item .env.example .env
 ```
 
-🪟 **Windows (cmd):**
+**Windows, cmd:**
+
 ```cmd
-cd lesson-1
 copy .env.example .env
 ```
 
-Проверьте, что `.env` содержит:
+Если `.env` уже существует, проверьте его настройки без перезаписи паролей:
 
 ```env
 POSTGRES_USER=de_user
 POSTGRES_PASSWORD=de_password
 POSTGRES_DB=raw_data
+POSTGRES_PORT=15432
 MINIO_ROOT_USER=minio_admin
 MINIO_ROOT_PASSWORD=minio_password
+MINIO_API_PORT=19000
+MINIO_CONSOLE_PORT=19001
 ```
 
-> **Важно:** `.env` содержит пароли и **не коммитится в Git**. В репозитории лежит только `.env.example`.
+| Подключение с ноутбука | Адрес | Учебные данные для входа |
+|---|---|---|
+| PostgreSQL / DBeaver | `localhost:15432` | База `raw_data`, `de_user` / `de_password` |
+| MinIO S3 API / Python | `http://localhost:19000` | `minio_admin` / `minio_password` |
+| MinIO Console / браузер | `http://localhost:19001` | `minio_admin` / `minio_password` |
 
-Убедитесь, что `.gitignore` содержит:
+Порты и имена переменных соответствуют остальным занятиям курса. Каждое занятие использует свой Compose-проект и свои тома. Перед запуском остановите другой учебный стенд, если он занимает эти порты: выполните `docker compose stop` **из его папки**, затем вернитесь в `lesson_1`.
 
-```
-.venv/
-.env
-__pycache__/
-*.pyc
-```
+Внутри Docker-сети адреса другие: `postgres:5432` и `minio:9000`. Публикация порта `15432:5432` означает: порт `15432` на ноутбуке ведёт на порт `5432` внутри PostgreSQL. Внешние порты привязаны к `127.0.0.1`.
 
-> 🪟 **Windows:** если при `docker compose up` увидите ошибку про `\r` в `.env` — значит, файл сохранён с CRLF. Откройте `.env` в VS Code, в правом нижнем углу переключите **CRLF → LF** и сохраните.
+## Шаг 3. Разберите Docker Compose
 
----
+Откройте `docker-compose.yml`. Имя проекта — `hse_de_lesson_1`. Compose формирует имена контейнеров автоматически, как в других занятиях:
 
-## Шаг 3. Проверить `docker-compose.yml`
+| Сервис | Имя контейнера при обычном запуске | Назначение |
+|---|---|---|
+| `postgres` | `hse_de_lesson_1-postgres-1` | Реляционная база данных |
+| `minio` | `hse_de_lesson_1-minio-1` | S3-совместимое объектное хранилище |
+| `storage-init` | `hse_de_lesson_1-storage-init-1` | Однократное создание бакета `landing-zone` |
 
-Файл должен содержать **три сервиса**: `postgres`, `minio`, `minio-init` (автосоздание бакета). Полное содержимое:
+Фиксированные `container_name` не нужны. В командах используем имя **сервиса**, например `docker compose logs postgres`, а не полное имя контейнера.
 
-```yaml
-services:
-  postgres:
-    image: postgres:15
-    container_name: de_postgres
-    restart: unless-stopped
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
-      POSTGRES_DB: ${POSTGRES_DB}
-    volumes:
-      - pg_data:/var/lib/postgresql/data
-      - ./init:/docker-entrypoint-initdb.d:ro
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
-      interval: 5s
-      timeout: 5s
-      retries: 5
-    networks:
-      - de_network
+Что задаёт Compose:
 
-  minio:
-    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
-    container_name: de_minio
-    restart: unless-stopped
-    command: server /data --console-address ":9001"
-    ports:
-      - "9000:9000"
-      - "9001:9001"
-    environment:
-      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
-      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
-    volumes:
-      - minio_data:/data
-    healthcheck:
-      test: ["CMD", "mc", "ready", "local"]
-      interval: 5s
-      timeout: 5s
-      retries: 5
-    networks:
-      - de_network
+- Образы PostgreSQL 15 и MinIO, используемые в учебном стеке.
+- Внешние порты из `.env`; внутренние порты сервисов остаются стандартными.
+- Именованные тома `pg_data` и `minio_data`, сохраняющие данные между запусками.
+- Проверки готовности PostgreSQL и MinIO.
+- Запуск `storage-init` после готовности MinIO. Он создаёт бакет, если его ещё нет, и завершается.
 
-  minio-init:
-    image: quay.io/minio/mc:latest
-    container_name: de_minio_init
-    depends_on:
-      minio:
-        condition: service_healthy
-    networks:
-      - de_network
-    entrypoint: >
-      /bin/sh -c "
-      mc alias set local http://minio:9000 ${MINIO_ROOT_USER} ${MINIO_ROOT_PASSWORD} &&
-      mc mb --ignore-existing local/landing-zone &&
-      echo 'Bucket landing-zone ready.'
-      "
+Проверьте конфигурацию:
 
-volumes:
-  pg_data:
-  minio_data:
-
-networks:
-  de_network:
-    driver: bridge
+```bash
+docker compose config --quiet
 ```
 
-> **Если `pgsty/minio` тоже перестанет работать** — используйте `cgr.dev/chainguard/minio:latest` и добавьте `user: "0:0"` в сервис `minio`. Это резервный вариант.
+Команда проверяет YAML и подстановку переменных. При успехе обычно ничего не выводит.
 
-> 🪟 **Windows:** файл `docker-compose.yml` должен быть сохранён в **UTF-8 без BOM** и с окончаниями строк **LF**. В VS Code: правый нижний угол → `CRLF` → выбрать `LF`, затем сохранить. Иначе Docker Compose может выдать ошибку парсинга YAML.
+## Шаг 4. Посмотрите SQL-инициализацию PostgreSQL
 
----
-
-## Шаг 4. Проверить `init/init.sql`
-
-Файл должен создавать схему `stg` и таблицу `orders`:
+Откройте `init/init.sql`:
 
 ```sql
 CREATE SCHEMA IF NOT EXISTS stg;
@@ -192,398 +127,241 @@ CREATE TABLE IF NOT EXISTS stg.orders (
     user_id INT NOT NULL,
     amount NUMERIC(10, 2) NOT NULL,
     status VARCHAR(50) NOT NULL,
-    loaded_at TIMESTAMP DEFAULT NOW()
+    loaded_at TIMESTAMP DEFAULT now()
 );
 ```
 
-> **Важно:** `init.sql` выполняется Postgres **только при первом старте** с пустым volume. Если вы меняете `init.sql` после первого запуска — изменения не применятся, пока не удалить volume (`docker compose down -v`).
+`stg` — схема для загруженных данных, `order_id` — уникальный идентификатор заказа, `loaded_at` — техническое время загрузки строки.
 
-> 🪟 **Windows:** сохраните `init.sql` в **UTF-8 без BOM** и с окончаниями строк **LF**. Иначе Postgres может пожаловаться на `syntax error at or near ""`.
+PostgreSQL выполняет файлы из `init` только при первом создании базы в пустом томе. Обычный перезапуск не очищает данные и не повторяет инициализацию.
 
----
-
-## Шаг 5. Запустить инфраструктуру
+## Шаг 5. Запустите инфраструктуру
 
 ```bash
 docker compose up -d
+docker compose ps -a
+docker compose logs storage-init
 ```
 
-Первый запуск скачивает образы (~1–2 минуты). Ожидаемый вывод:
+- `up -d` запускает сервисы в фоне. При первом запуске скачивает образы.
+- `ps -a` показывает также завершившийся одноразовый сервис.
+- `logs storage-init` показывает результат создания бакета.
 
-```
-[+] Running 4/4
- ✔ Network lesson-1_de_network  Created
- ✔ Container de_postgres        Healthy
- ✔ Container de_minio           Healthy
- ✔ Container de_minio_init      Exited (0)
-```
+**Ожидаем:**
 
-> `minio-init` в статусе `Exited (0)` — это **нормально**. Контейнер создал бакет, завершился с кодом 0 и больше не нужен.
+- `postgres` и `minio` — `Up (healthy)`; сначала возможен статус `health: starting`.
+- `storage-init` — `Exited (0)`.
+- В его журнале есть `Bucket landing-zone ready.`.
 
-Проверьте статус:
+`Exited (0)` для `storage-init` означает успешное завершение, а не ошибку. Повторный запуск не удаляет существующий бакет и его объекты.
+
+При проблемах:
 
 ```bash
-docker compose ps
+docker compose logs --tail 100 postgres
+docker compose logs --tail 100 minio
+docker compose logs --tail 100 storage-init
 ```
 
-Должны быть `de_postgres` и `de_minio` в статусе `Up (healthy)`. `de_minio_init` — `Exited (0)`.
+Если порт занят, проверьте `docker ps` и остановите соответствующий учебный стенд из его папки. Для обычной работы менять согласованные порты не требуется.
 
-Проверьте, что бакет создался:
+## Шаг 6. Создайте виртуальное окружение и установите зависимости
 
-```bash
-docker compose logs minio-init
-```
-
-Должно быть: `Bucket landing-zone ready.`
-
-> 🪟 **Windows:** если `docker compose up -d` падает с ошибкой `Ports are not available: exposing port TCP 0.0.0.0:5432` — порт 5432 занят (часто локальным Postgres или другим контейнером). Освободите порт: `netstat -ano | findstr :5432`, найдите PID в последней колонке, `taskkill /PID <pid> /F`. Или поменяйте порт в compose на `"5433:5432"` и в DBeaver указывайте `5433`.
-
----
-
-## Шаг 6. Создать виртуальное окружение и установить зависимости
-
-### 🍎 macOS / Linux
+**macOS / Linux:**
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-pip install -r scripts/requirements.txt
+python -m pip install -r scripts/requirements.txt
 ```
 
-### 🪟 Windows (PowerShell)
+**Windows, PowerShell:**
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-pip install -r scripts/requirements.txt
+python -m pip install -r scripts/requirements.txt
 ```
 
-> 🪟 **Если PowerShell блокирует активацию:** вы увидите ошибку `cannot be loaded because running scripts is disabled on this system`. Выполните один раз:
-> ```powershell
-> Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
-> ```
-> Подтвердите `Y`, затем снова `.venv\Scripts\Activate.ps1`.
+Если PowerShell блокирует активацию, можно обращаться к Python окружения напрямую, без изменения политики выполнения:
 
-### 🪟 Windows (cmd)
+```powershell
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r scripts/requirements.txt
+```
+
+В таком случае в следующих шагах вместо `python` используйте `.\.venv\Scripts\python.exe`.
+
+**Windows, cmd:**
 
 ```cmd
 python -m venv .venv
 .venv\Scripts\activate.bat
 python -m pip install --upgrade pip
-pip install -r scripts/requirements.txt
+python -m pip install -r scripts\requirements.txt
 ```
 
-> 🪟 Если `python` не найден — попробуйте `py -3 -m venv .venv` и далее `py -3 -m pip ...`. Или переустановите Python с галочкой «Add Python to PATH».
+Если команда `python` не найдена в Windows, для создания окружения можно использовать `py -3 -m venv .venv`.
 
-В начале строки терминала должен появиться префикс `(.venv)`:
-
-```
-(.venv) vladislavboyar@MacBook-Air lesson-1 %
-(.venv) PS C:\Users\Vlad\lesson-1>
-(.venv) C:\Users\Vlad\lesson-1>
-```
-
-Проверьте, что всё встало:
+Проверьте зависимости в выбранном окружении:
 
 ```bash
 python -c "import boto3, psycopg2, faker, dotenv; print('OK')"
 ```
 
-Должно вывести `OK`.
+**Ожидаем:** `OK`. Устанавливаются boto3 для S3, psycopg2 для PostgreSQL, Faker и python-dotenv.
 
----
+## Шаг 7. Разберите два Python-скрипта
 
-## Шаг 7. Проверить скрипты
+Откройте файлы в `scripts`:
 
-### `scripts/requirements.txt`
+| Скрипт | Что делает |
+|---|---|
+| `generate_and_upload.py` | Генерирует 1000 заказов, формирует CSV в памяти и загружает его в `s3://landing-zone/orders/orders.csv` |
+| `load_to_postgres.py` | Читает CSV из MinIO и вставляет заказы в `stg.orders` |
 
-```txt
-boto3>=1.34.0
-psycopg2-binary>=2.9.9
-Faker>=22.0.0
-python-dotenv>=1.0.0
-```
+Оба скрипта читают учётные данные из `.env`. Поскольку они работают на ноутбуке, S3 endpoint — `localhost` с `MINIO_API_PORT`, PostgreSQL — `localhost` с `POSTGRES_PORT`. По умолчанию это `19000` и `15432`.
 
-### `scripts/generate_and_upload.py`
+Поля заказов: `order_id`, `order_date`, `user_id`, `amount`, `status`. Статусы — `new`, `processing`, `delivered`, `cancelled`. Состав данных и их обработка одинаковы при любом способе настройки портов.
 
-Генерирует 1000 заказов и загружает CSV в MinIO:
+Вставка использует `ON CONFLICT (order_id) DO NOTHING`: повторная загрузка **того же файла** не добавляет дубли заказов.
 
-```python
-import os
-import uuid
-import random
-from datetime import datetime, timedelta
+## Шаг 8. Подключите DBeaver к PostgreSQL
 
-import boto3
-from faker import Faker
-from dotenv import load_dotenv
+Создайте подключение PostgreSQL:
 
-load_dotenv()
-fake = Faker()
+| Поле | Значение |
+|---|---|
+| Host | `localhost` |
+| Port | `15432` |
+| Database | `raw_data` |
+| Username | `de_user` |
+| Password | `de_password` |
 
-# 1. Генерация данных
-statuses = ["new", "processing", "delivered", "cancelled"]
-rows = []
-for _ in range(1000):
-    rows.append({
-        "order_id": str(uuid.uuid4()),
-        "order_date": (datetime.now() - timedelta(days=random.randint(0, 30))).isoformat(),
-        "user_id": random.randint(1, 100),
-        "amount": round(random.uniform(10, 10000), 2),
-        "status": random.choice(statuses),
-    })
+Нажмите Test Connection; при первом подключении скачайте предложенный JDBC-драйвер. В дереве базы откройте схему `stg`, таблицу `orders`. На свежем стенде таблица пока пустая.
 
-# 2. Формирование CSV в памяти
-header = "order_id,order_date,user_id,amount,status"
-lines = [header] + [
-    f"{r['order_id']},{r['order_date']},{r['user_id']},{r['amount']},{r['status']}"
-    for r in rows
-]
-csv_bytes = "\n".join(lines).encode("utf-8")
+Если меняли `.env`, используйте свои значения. На занятиях 1–2 учебная база называется `raw_data`, в заданиях с маркетинговым календарём — `marketing`; адрес PostgreSQL, порт и стандартный пользователь остаются согласованными.
 
-# 3. Загрузка в MinIO
-s3 = boto3.client(
-    "s3",
-    endpoint_url="http://localhost:9000",
-    aws_access_key_id=os.environ["MINIO_ROOT_USER"],
-    aws_secret_access_key=os.environ["MINIO_ROOT_PASSWORD"],
-)
-s3.put_object(Bucket="landing-zone", Key="orders/orders.csv", Body=csv_bytes)
+## Шаг 9. Сгенерируйте CSV и загрузите его в MinIO
 
-print(f"Uploaded {len(rows)} orders to s3://landing-zone/orders/orders.csv")
-```
+**Где:** терминал в `lesson_1`, виртуальное окружение активно.
 
-### `scripts/load_to_postgres.py`
-
-Читает CSV из MinIO и вставляет строки в `stg.orders`:
-
-```python
-import os
-import csv
-import io
-
-import boto3
-import psycopg2
-from psycopg2.extras import execute_values
-from dotenv import load_dotenv
-
-load_dotenv()
-
-# 1. Чтение CSV из MinIO
-s3 = boto3.client(
-    "s3",
-    endpoint_url="http://localhost:9000",
-    aws_access_key_id=os.environ["MINIO_ROOT_USER"],
-    aws_secret_access_key=os.environ["MINIO_ROOT_PASSWORD"],
-)
-obj = s3.get_object(Bucket="landing-zone", Key="orders/orders.csv")
-content = obj["Body"].read().decode("utf-8")
-
-reader = csv.DictReader(io.StringIO(content))
-orders = []
-for row in reader:
-    orders.append((
-        row["order_id"],
-        row["order_date"],
-        int(row["user_id"]),
-        float(row["amount"]),
-        row["status"],
-    ))
-
-# 2. Вставка в Postgres
-conn = psycopg2.connect(
-    host="localhost",
-    port=5432,
-    dbname=os.environ["POSTGRES_DB"],
-    user=os.environ["POSTGRES_USER"],
-    password=os.environ["POSTGRES_PASSWORD"],
-)
-with conn, conn.cursor() as cur:
-    execute_values(
-        cur,
-        """
-        INSERT INTO stg.orders (order_id, order_date, user_id, amount, status)
-        VALUES %s
-        ON CONFLICT (order_id) DO NOTHING
-        """,
-        orders,
-    )
-conn.close()
-
-print(f"Loaded {len(orders)} orders into stg.orders")
-```
-
-> **Обратите внимание:** `ON CONFLICT (order_id) DO NOTHING` делает скрипт идемпотентным — повторный запуск не создаёт дубли.
-
-> 🪟 **Windows:** оба скрипта должны быть сохранены в **UTF-8** (без BOM). Если в CSV попадёт BOM (`\ufeff` в начале файла), `csv.DictReader` может включить его в имя первого столбца (`\ufefforder_id`), и `row["order_id"]` упадёт с `KeyError`. В VS Code: правый нижний угол → `UTF-8 with BOM` → выбрать `UTF-8`.
-
----
-
-## Шаг 8. Подключить DBeaver к Postgres
-
-1. Откройте **DBeaver** → «New Database Connection» (`Ctrl+Shift+N` / `Cmd+Shift+N`).
-2. Выберите **PostgreSQL** → Next.
-3. Заполните:
-   - **Host:** `localhost`
-   - **Port:** `5432`
-   - **Database:** `raw_data`
-   - **Username:** `de_user`
-   - **Password:** `de_password`
-   - ✅ **Save password locally**
-4. «Test Connection» → должно быть «Connected» → Finish.
-5. В дереве слева: `raw_data → Databases → raw_data → Schemas → stg → Tables → orders` (таблица существует, но пустая).
-
-> Если DBeaver не подключается: проверьте, что `docker compose ps` показывает `de_postgres` в статусе `Up (healthy)`. Если контейнер `Restarting` — смотрите `docker compose logs postgres`.
-
-> 🪟 **Windows:** если DBeaver выдаёт `Connection refused` при том, что контейнер `Up (healthy)` — проверьте, не занимает ли порт 5432 локальный Postgres (см. шаг 5). Также убедитесь, что в DBeaver host именно `localhost`, а не `127.0.0.1` (иногда помогает именно `localhost` из-за IPv6-резолвинга).
-
----
-
-## Шаг 9. Сгенерировать данные и загрузить в MinIO
-
-Убедитесь, что venv активирован (префикс `(.venv)`), и запустите:
-
-🍎 **macOS / Linux:**
 ```bash
 python scripts/generate_and_upload.py
 ```
 
-🪟 **Windows (PowerShell / cmd):**
-```powershell
-python scripts\generate_and_upload.py
-```
+В Windows также можно использовать путь `scripts\generate_and_upload.py`.
 
-> 🪟 **Windows:** в PowerShell и cmd разделитель пути — `\`, а не `/`. Хотя `python scripts/generate_and_upload.py` (с прямым слэшем) тоже работает в большинстве случаев — Windows нормально воспринимает оба варианта.
+**Ожидаем:**
 
-Ожидаемый вывод:
-
-```
+```text
 Uploaded 1000 orders to s3://landing-zone/orders/orders.csv
 ```
 
-> **Возможное предупреждение:** `PythonDeprecationWarning: Boto3 will no longer support Python 3.9 starting April 29, 2026`. Это **не ошибка**, а предупреждение. Скрипт отработал. Если хотите убрать — пересоздайте venv на Python 3.10+ (см. раздел «Типичные проблемы» ниже).
+Откройте **http://localhost:19001** и войдите с `minio_admin` / `minio_password`. В бакете `landing-zone` найдите `orders/orders.csv`. Файл содержит заголовок и 1000 строк данных.
 
-**Проверка:** откройте `http://localhost:9001`, войдите (`minio_admin` / `minio_password`), зайдите в `landing-zone → orders → orders.csv`. Файл должен быть на месте.
+Console работает на порту `19001`, а Python обращается к S3 API на `19000`. Это два интерфейса одного сервиса.
 
-> 🪟 **Windows:** если браузер не открывает `localhost:9001` — попробуйте `http://127.0.0.1:9001`. Если и это не работает — проверьте `docker compose ps`, контейнер `de_minio` должен быть `Up (healthy)`.
+## Шаг 10. Загрузите данные из MinIO в PostgreSQL
 
----
+**Где:** тот же терминал и виртуальное окружение.
 
-## Шаг 10. Переложить данные из MinIO в Postgres
-
-🍎 **macOS / Linux:**
 ```bash
 python scripts/load_to_postgres.py
 ```
 
-🪟 **Windows (PowerShell / cmd):**
-```powershell
-python scripts\load_to_postgres.py
-```
+**Ожидаем:**
 
-Ожидаемый вывод:
-
-```
+```text
 Loaded 1000 orders into stg.orders
 ```
 
----
+Скрипт скачивает существующий CSV, преобразует значения и вставляет строки в таблицу. Сообщение показывает число прочитанных заказов; при повторе часть или все строки могут быть пропущены по уникальному ключу.
 
-## Шаг 11. Проверить результат в DBeaver
+## Шаг 11. Проверьте результат в DBeaver
 
-В DBeaver откройте SQL Editor (`F3`) и выполните:
+**Где:** SQL-редактор подключения к `raw_data`.
 
 ```sql
--- 1. Количество строк
-SELECT COUNT(*) FROM stg.orders;
--- Ожидается: 1000
+-- На свежем стенде после одной генерации и загрузки: 1000 строк.
+SELECT count(*) AS orders_count
+FROM stg.orders;
 
--- 2. Первые 5 заказов
-SELECT * FROM stg.orders LIMIT 5;
+-- Поля данных и технические поля загрузки.
+SELECT *
+FROM stg.orders
+ORDER BY id
+LIMIT 5;
 
--- 3. Распределение по статусам
-SELECT status, COUNT(*) AS cnt
+-- Сколько заказов каждого статуса.
+SELECT status, count(*) AS orders_count
 FROM stg.orders
 GROUP BY status
-ORDER BY cnt DESC;
+ORDER BY orders_count DESC;
 
--- 4. Проверка суммы
-SELECT MIN(amount), MAX(amount), AVG(amount) FROM stg.orders;
+-- Диапазон и среднее значение суммы заказа.
+SELECT min(amount), max(amount), avg(amount)
+FROM stg.orders;
 ```
 
-Если `COUNT(*)` = 1000 — **практика завершена успешно**.
+Распределение статусов и суммы случайные: фиксированных контрольных значений для них нет. На свежем стенде после одной генерации количество заказов равно 1000.
 
----
+## Шаг 12. Проверьте повторную загрузку
 
-## Шаг 12. Проверить идемпотентность (бонус)
+Повторите **только загрузку**, не генерацию:
 
-Запустите загрузку ещё раз:
-
-🍎 **macOS / Linux:**
 ```bash
 python scripts/load_to_postgres.py
 ```
 
-🪟 **Windows:**
-```powershell
-python scripts\load_to_postgres.py
-```
-
-Снова увидите `Loaded 1000 orders into stg.orders`, но в БД по-прежнему **1000 строк**, а не 2000:
+В DBeaver:
 
 ```sql
-SELECT COUNT(*) FROM stg.orders;   -- всё ещё 1000
+SELECT count(*) AS orders_count
+FROM stg.orders;
 ```
 
-Это правильное поведение благодаря `ON CONFLICT (order_id) DO NOTHING`. Такой принцип называется **идемпотентностью** — повторный запуск не меняет результат. Это ключевой навык для DE, который пригодится в ДЗ и на следующих занятиях.
+**Ожидаем:** количество не изменилось — на свежем стенде осталось 1000 строк. Это идемпотентность загрузки того же входа по `order_id`.
 
----
+Если снова выполнить `generate_and_upload.py`, он создаст другие UUID и заменит объект CSV в MinIO новым набором. Загрузка такого файла добавит новые заказы. Поэтому повтор генерации и повтор загрузки одного файла дают разные результаты.
 
-## ✅ Итог занятия 1
+## Завершение работы
 
-К концу практики у вас:
-- 2 контейнера `Up (healthy)` — `de_postgres` и `de_minio`.
-- Bucket `landing-zone` с файлом `orders/orders.csv` (1000 строк).
-- Схема `stg` и таблица `stg.orders` в Postgres с 1000 строками.
-- DBeaver подключён и показывает данные.
-- Проверена идемпотентность загрузки.
+**Где:** терминал в `lesson_1`.
 
-На следующем занятии мы обернём эти два скрипта в **Airflow DAG**, и они будут запускаться по расписанию, а не вручную.
+```bash
+docker compose down
+```
 
----
+Команда останавливает и удаляет контейнеры и сеть проекта. Именованные тома с данными сохраняются. Для продолжения:
 
-## ⚠️ Типичные проблемы и решения
+```bash
+docker compose up -d
+```
 
-| Симптом | Причина | Решение |
-| :--- | :--- | :--- |
-| `Top-level object must be a mapping` | В папке есть пустой/битый `docker-compose.override.yml`, или файл не сохранён | `ls -la` (🍎) / `dir` (🪟), удалить `docker-compose.override.yml`; проверить, что `docker-compose.yml` начинается с `services:` |
-| `pull access denied for minio/minio` | Официальный образ MinIO удалён с Docker Hub | Использовать `pgsty/minio:RELEASE.2026-08-04T00-00-00Z` (или `cgr.dev/chainguard/minio`) |
-| `unauthorized: access to the requested resource is not authorized` | Образ `quay.io/minio/minio` требует логина | Использовать `pgsty/minio` (форк на Docker Hub) |
-| `port is already allocated` / `Ports are not available` | Порт занят другим контейнером или локальной БД | `docker ps` (🍎) / `netstat -ano \| findstr :5432` (🪟), остановить процесс или поменять порт в compose на `"5433:5432"` |
-| `Cannot connect to the Docker daemon` | Docker Desktop не запущен | Открыть Docker Desktop, дождаться «Engine running» |
-| `connection refused` в DBeaver | Postgres не `Up (healthy)` | `docker compose ps`, `docker compose logs postgres` |
-| `password authentication failed` | Пароль в `.env` не совпадает с контейнером | `docker compose down -v && docker compose up -d` (пересоздаст БД) |
-| `relation "stg.orders" does not exist` | `init.sql` не выполнился | Проверить `docker compose logs postgres`; пересоздать volume `docker compose down -v && docker compose up -d` |
-| `NoSuchBucket: landing-zone` | `minio-init` не отработал | `docker compose logs minio-init`; создать бакет вручную в MinIO Console |
-| `ModuleNotFoundError: No module named 'boto3'` | venv не активирован или зависимости не установлены | Активировать venv (шаг 6), `pip install -r scripts/requirements.txt` |
-| `PythonDeprecationWarning: Boto3 will no longer support Python 3.9` | В venv стоит Python 3.9 | Игнорировать (работает) или пересоздать venv на Python 3.10+ |
-| `psycopg2.OperationalError: could not connect to server` | В скрипте host = `postgres` вместо `localhost` | В скрипте на ноутбуке host должен быть `localhost` (внутри Docker — имена, снаружи — localhost) |
-| 🪟 `cannot be loaded because running scripts is disabled` (PowerShell) | Execution policy блокирует активацию venv | `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` |
-| 🪟 `python: command not found` | Python не в PATH | Переустановить Python с галочкой «Add Python to PATH» или использовать `py -3` |
-| 🪟 `syntax error at or near ""` в Postgres | `init.sql` сохранён с BOM | Сохранить `init.sql` в UTF-8 **без BOM**, окончания строк LF |
-| 🪟 `KeyError: 'order_id'` при чтении CSV | CSV сохранён с BOM, `\ufefforder_id` | Сохранить скрипт/CSV в UTF-8 без BOM; либо в скрипте открывать CSV с `encoding="utf-8-sig"` |
-| 🪟 `docker compose` ругается на `\r` в `.env` / YAML | Файл сохранён с CRLF | В VS Code переключить CRLF → LF и сохранить |
-| 🪟 `permission denied` при монтировании `init/` | Общий диск или OneDrive-папка | Переместить проект в локальную папку (например, `C:\projects\lesson-1`), не в OneDrive |
+Повторное создание бакета безопасно: `storage-init` использует `--ignore-existing`. Данные PostgreSQL и MinIO относятся к проекту `hse_de_lesson_1`; другие занятия имеют собственные проекты и данные.
 
----
+## Типичные проблемы
 
-## 📌 Что важно запомнить
+| Симптом | Что проверить |
+|---|---|
+| Docker Engine недоступен | Docker Desktop запущен; `docker version` показывает Server |
+| Порт занят | `docker ps`; другой учебный стенд остановлен на 15432 / 19000 / 19001 |
+| Нет бакета `landing-zone` | `docker compose logs storage-init`; после готовности MinIO повторить `docker compose run --rm storage-init` |
+| Скрипт не видит S3 | MinIO healthy, `MINIO_API_PORT=19000`, endpoint для ноутбука — `localhost`, не имя сервиса `minio` |
+| DBeaver или скрипт не подключается к БД | PostgreSQL healthy, порт 15432, база raw_data, настройки `.env` |
+| Пароль PostgreSQL не подходит | Пароль в существующем томе не меняется от редактирования `.env`; используйте настройки, с которыми создавалась база |
+| Нет таблицы `stg.orders` | SQL-инициализация выполняется только при первом создании базы; проверьте журнал PostgreSQL и выбранный проект |
+| `ModuleNotFoundError` | Используется Python из `.venv`, зависимости установлены в это окружение |
+| PowerShell блокирует активацию | Запускать `.\.venv\Scripts\python.exe` напрямую |
+| Строк больше 1000 | Генератор запускали повторно: новые UUID добавляют новые заказы. Для проверки повторной загрузки используйте один и тот же файл |
 
-1. **Volumes** (`pg_data`, `minio_data`) сохраняют данные между `docker compose down` и `up`. `down -v` — удаляет.
-2. **Внутри Docker** контейнеры видят друг друга по именам (`postgres`, `minio`). **Снаружи** (скрипты на ноутбуке, DBeaver) — по `localhost` и проброшенным портам (`5432`, `9000`).
-3. **`.env`** хранит пароли, не коммитится. В Git — только `.env.example`.
-4. **`init.sql`** выполняется только при **первом** старте с пустым volume. Меняете схему — пересоздайте volume.
-5. **Идемпотентность** (`ON CONFLICT DO NOTHING`) — повторный запуск не создаёт дубли. Это основа надёжных пайплайнов.
-6. 🪟 **Windows-специфика:** UTF-8 без BOM, окончания строк LF для файлов, которые читает Docker/Postgres; `\` в путях PowerShell/cmd; `Set-ExecutionPolicy` для активации venv.
+## Что важно запомнить
+
+- Compose-проект определяет группу сервисов, их сеть и тома. Имена контейнеров формируются автоматически.
+- Адреса внутри Docker и адреса с ноутбука различаются. В Python и DBeaver этого занятия используем внешние порты из `.env`.
+- MinIO хранит объект CSV, PostgreSQL — строки таблицы. Перенос выполняет наш Python-скрипт.
+- Том сохраняет данные после остановки контейнера; обычный перезапуск не очищает таблицы.
+- Уникальный `order_id` позволяет повторно загрузить один файл без дублей.

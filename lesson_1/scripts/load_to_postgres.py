@@ -12,7 +12,7 @@ load_dotenv()
 # 1. Чтение CSV из MinIO
 s3 = boto3.client(
     "s3",
-    endpoint_url="http://localhost:9000",
+    endpoint_url=f"http://localhost:{os.environ.get('MINIO_API_PORT', '19000')}",
     aws_access_key_id=os.environ["MINIO_ROOT_USER"],
     aws_secret_access_key=os.environ["MINIO_ROOT_PASSWORD"],
 )
@@ -33,7 +33,7 @@ for row in reader:
 # 2. Вставка в Postgres
 conn = psycopg2.connect(
     host="localhost",
-    port=5432,
+    port=int(os.environ.get("POSTGRES_PORT", "15432")),
     dbname=os.environ["POSTGRES_DB"],
     user=os.environ["POSTGRES_USER"],
     password=os.environ["POSTGRES_PASSWORD"],

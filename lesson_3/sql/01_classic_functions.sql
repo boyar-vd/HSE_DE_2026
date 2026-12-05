@@ -28,7 +28,7 @@ begin
     insert into classic_ods.orders(order_id,customer_id,order_date,amount)
     select 
         order_id::integer,
-        customer_id,stg.demo_orders
+        customer_id,
         order_date_text::date,
         amount_text::numeric(12,2)
     from stg.demo_orders;
@@ -66,7 +66,7 @@ returns jsonb language plpgsql as $$
 begin
     -- Два вызова координатора не выполняются одновременно.
     perform pg_advisory_xact_lock(30030);
-    
+
     -- PERFORM вызывает функцию, когда её результат не нужен.
     perform classic_etl.refresh_orders();
     perform classic_etl.refresh_customer_totals();

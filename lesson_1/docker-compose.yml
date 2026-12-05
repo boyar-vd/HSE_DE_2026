@@ -1,50 +1,58 @@
+name: hse_de_lesson_1
+
 services:
   postgres:
     image: postgres:15
-    container_name: de_postgres
     restart: unless-stopped
     ports:
-      - "5432:5432"
+      - "127.0.0.1:${POSTGRES_PORT:-15432}:5432"
     environment:
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
-      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER:?Create .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Create .env}
+      POSTGRES_DB: ${POSTGRES_DB:-raw_data}
     volumes:
       - pg_data:/var/lib/postgresql/data
       - ./init:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      test: [CMD-SHELL, 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
       interval: 5s
       timeout: 5s
-      retries: 5
-    networks:
-      - de_network
+      retries: 20
 
   minio:
     image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
-    container_name: de_minio
     restart: unless-stopped
     command: server /data --console-address ":9001"
     ports:
-      - "9000:9000"
-      - "9001:9001"
+      - "127.0.0.1:${MINIO_API_PORT:-19000}:9000"
+      - "127.0.0.1:${MINIO_CONSOLE_PORT:-19001}:9001"
     environment:
-      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
-      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Create .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Create .env}
     volumes:
       - minio_data:/data
     healthcheck:
-      test: ["CMD", "mc", "ready", "local"]
+      test: [CMD, curl, --fail, http://localhost:9000/minio/health/live]
       interval: 5s
       timeout: 5s
-      retries: 5
-    networks:
-      - de_network
+      retries: 20
+
+  # Одноразовый шаг: создаём бакет до запуска Python-скриптов на ноутбуке.
+  storage-init:
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
+    depends_on:
+      minio:
+        condition: service_healthy
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    entrypoint: [/bin/sh, -ec]
+    command:
+      - |
+        mc alias set course http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD"
+        mc mb --ignore-existing course/landing-zone
+        echo 'Bucket landing-zone ready.'
 
 volumes:
   pg_data:
   minio_data:
-
-networks:
-  de_network:
-    driver: bridge
